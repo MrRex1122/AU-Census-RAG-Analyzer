@@ -1,0 +1,14 @@
+artifact_uri: file:D:/Python Gemini Tool/AU Census RAG Analyzer/census-rag/mlruns/456111484099824982/f0174c65b0024c30a8bfb0e6e7684ab0/artifacts
+end_time: 1772172550408
+entry_point_name: ''
+experiment_id: '456111484099824982'
+lifecycle_stage: active
+run_id: f0174c65b0024c30a8bfb0e6e7684ab0
+run_name: ragas_eval_local
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1772172550246
+status: 3
+tags: []
+user_id: evgen

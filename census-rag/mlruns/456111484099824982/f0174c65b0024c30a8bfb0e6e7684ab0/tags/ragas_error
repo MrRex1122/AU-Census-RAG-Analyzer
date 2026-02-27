@@ -1,0 +1,1 @@
+All metrics must be initialised metric objects, e.g: metrics=[BleuScore(), AspectCritic()]

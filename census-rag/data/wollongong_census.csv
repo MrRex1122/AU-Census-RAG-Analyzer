@@ -1,0 +1,1001 @@
+row_id,state,lga,suburb,age,age_group,education_level,field_of_study,employment_status,weekly_income_aud,annual_income_aud,household_income_aud,census_year
+1,NSW,Wollongong,Corrimal,46,45-54,Certificate,Education,Full-time,1373.06,71399.23,161735.29,2021
+2,NSW,Wollongong,Wollongong,34,25-34,Certificate,Health,Full-time,1393.91,72483.12,101371.06,2021
+3,NSW,Wollongong,Corrimal,28,25-34,Bachelor,Arts,Full-time,1347.4,70064.95,151149.3,2021
+4,NSW,Wollongong,Corrimal,33,25-34,Postgraduate,Engineering,Full-time,2159.84,112311.86,142736.64,2021
+5,NSW,Shellharbour,Shellharbour,19,18-24,Bachelor,Health,Unemployed,225.27,11714.11,19013.97,2021
+6,NSW,Wollongong,Figtree,44,35-44,Postgraduate,Health,Part-time,1171.0,60892.04,73513.78,2021
+7,NSW,Wollongong,Fairy Meadow,35,35-44,Certificate,Computer Science,Full-time,1691.45,87955.22,171038.2,2021
+8,NSW,Wollongong,Dapto,31,25-34,Certificate,Science,Full-time,1297.92,67491.8,129004.75,2021
+9,NSW,Wollongong,Wollongong,36,35-44,Diploma,Science,Full-time,1426.93,74200.56,136988.12,2021
+10,NSW,Wollongong,Corrimal,48,45-54,Certificate,Computer Science,Full-time,1572.76,81783.45,121421.93,2021
+11,NSW,Wollongong,Fairy Meadow,59,55-64,Certificate,Education,Full-time,1403.86,73000.73,167404.15,2021
+12,NSW,Wollongong,Warrawong,36,35-44,Bachelor,Engineering,Full-time,1902.92,98951.65,224845.71,2021
+13,NSW,Wollongong,Dapto,44,35-44,Diploma,Computer Science,Full-time,2233.22,116127.34,149463.02,2021
+14,NSW,Wollongong,Corrimal,40,35-44,High School,Business,Unemployed,220,11440,20722.34,2021
+15,NSW,Kiama,Kiama Downs,38,35-44,Bachelor,Education,Full-time,1627.01,84604.3,125513.14,2021
+16,NSW,Wollongong,Corrimal,46,45-54,Diploma,Science,Part-time,1017.21,52895.07,78244.31,2021
+17,NSW,Wollongong,Figtree,48,45-54,Postgraduate,Engineering,Full-time,2479.78,128948.36,246447.75,2021
+18,NSW,Wollongong,Wollongong,38,35-44,Bachelor,Health,Full-time,1597.05,83046.35,129153.28,2021
+19,NSW,Wollongong,Wollongong,59,55-64,Bachelor,Engineering,Full-time,1998.79,103936.93,233599.51,2021
+20,NSW,Shellharbour,Shellharbour,48,45-54,High School,Arts,Part-time,661.52,34398.87,45079.35,2021
+21,NSW,Wollongong,Warrawong,28,25-34,Postgraduate,Business,Full-time,1847.01,96044.43,175196.58,2021
+22,NSW,Wollongong,Unanderra,40,35-44,Postgraduate,Health,Full-time,2072.88,107789.51,193694.5,2021
+23,NSW,Wollongong,Wollongong,38,35-44,Bachelor,Engineering,Full-time,2023.64,105229.09,130351.63,2021
+24,NSW,Wollongong,Corrimal,40,35-44,Bachelor,Computer Science,Full-time,2262.34,117641.44,233662.05,2021
+25,NSW,Wollongong,Fairy Meadow,55,55-64,Bachelor,Business,Part-time,1324.69,68883.91,148745.94,2021
+26,NSW,Wollongong,Wollongong,47,45-54,Diploma,Business,Part-time,1094.24,56900.64,113329.32,2021
+27,NSW,Kiama,Kiama Downs,46,45-54,Certificate,Arts,Full-time,1298.62,67528.0,93712.74,2021
+28,NSW,Wollongong,Warrawong,28,25-34,Certificate,Science,Full-time,1236.71,64308.75,143195.43,2021
+29,NSW,Wollongong,Figtree,70,65+,Bachelor,Science,Unemployed,321.23,16704.13,36930.66,2021
+30,NSW,Wollongong,Wollongong,28,25-34,Diploma,Computer Science,Full-time,1753.5,91181.89,217162.09,2021
+31,NSW,Wollongong,Fairy Meadow,39,35-44,Diploma,Science,Unemployed,220.93,11488.27,21192.53,2021
+32,NSW,Wollongong,Unanderra,42,35-44,Postgraduate,Health,Full-time,2075.2,107910.44,224989.97,2021
+33,NSW,Wollongong,Wollongong,24,18-24,Postgraduate,Computer Science,Unemployed,332.55,17292.4,21617.91,2021
+34,NSW,Wollongong,Wollongong,22,18-24,High School,Computer Science,Student,549.36,28566.97,41644.05,2021
+35,NSW,Wollongong,Figtree,27,25-34,Bachelor,Health,Student,691.52,35959.23,50534.36,2021
+36,NSW,Wollongong,Unanderra,37,35-44,Bachelor,Engineering,Full-time,1977.15,102812.01,214859.69,2021
+37,NSW,Wollongong,Wollongong,18,18-24,Postgraduate,Computer Science,Full-time,2207.87,114809.2,170089.89,2021
+38,NSW,Shellharbour,Shellharbour,55,55-64,Diploma,Engineering,Part-time,1045.36,54358.65,110316.8,2021
+39,NSW,Wollongong,Corrimal,54,45-54,High School,Arts,Full-time,1040.99,54131.53,107139.08,2021
+40,NSW,Shellharbour,Shellharbour,40,35-44,High School,Health,Full-time,1223.41,63617.14,121256.63,2021
+41,NSW,Wollongong,Unanderra,41,35-44,Certificate,Health,Student,700.21,36410.68,80381.3,2021
+42,NSW,Wollongong,Wollongong,28,25-34,High School,Arts,Part-time,555.28,28874.67,42660.72,2021
+43,NSW,Wollongong,Unanderra,24,18-24,High School,Computer Science,Student,562.3,29239.54,66663.54,2021
+44,NSW,Wollongong,Figtree,45,45-54,Certificate,Computer Science,Full-time,1587.27,82538.25,187669.44,2021
+45,NSW,Wollongong,Port Kembla,53,45-54,Certificate,Engineering,Full-time,1468.77,76375.88,162309.83,2021
+46,NSW,Shellharbour,Shellharbour,23,18-24,Certificate,Science,Student,579.92,30155.93,71477.32,2021
+47,NSW,Wollongong,Port Kembla,38,35-44,Bachelor,Engineering,Unemployed,294.84,15331.85,33006.32,2021
+48,NSW,Shellharbour,Shellharbour,40,35-44,Bachelor,Computer Science,Part-time,1184.98,61619.13,136994.2,2021
+49,NSW,Wollongong,Fairy Meadow,42,35-44,Certificate,Arts,Full-time,1060.22,55131.42,65031.95,2021
+50,NSW,Wollongong,Wollongong,25,25-34,Postgraduate,Engineering,Part-time,1407.67,73199.05,120749.0,2021
+51,NSW,Kiama,Kiama Downs,18,18-24,High School,Science,Full-time,896.93,46640.33,109752.53,2021
+52,NSW,Wollongong,Fairy Meadow,46,45-54,Bachelor,Engineering,Full-time,2053.69,106791.68,191080.09,2021
+53,NSW,Wollongong,Dapto,28,25-34,Bachelor,Computer Science,Student,818.28,42550.77,77572.82,2021
+54,NSW,Wollongong,Unanderra,36,35-44,Diploma,Computer Science,Full-time,1589.39,82648.12,129158.35,2021
+55,NSW,Wollongong,Dapto,48,45-54,Certificate,Business,Full-time,1329.76,69147.45,114300.77,2021
+56,NSW,Wollongong,Fairy Meadow,45,45-54,Postgraduate,Education,Student,919.75,47827.12,91799.08,2021
+57,NSW,Wollongong,Dapto,36,35-44,Certificate,Business,Full-time,1376.99,71603.25,140942.55,2021
+58,NSW,Wollongong,Warrawong,29,25-34,Diploma,Science,Part-time,855.34,44477.64,60583.62,2021
+59,NSW,Wollongong,Wollongong,20,18-24,Certificate,Arts,Student,442.14,22991.23,45775.41,2021
+60,NSW,Wollongong,Fairy Meadow,37,35-44,Certificate,Health,Part-time,878.75,45694.89,56708.97,2021
+61,NSW,Wollongong,Dapto,31,25-34,Bachelor,Business,Full-time,1605.56,83488.93,164479.24,2021
+62,NSW,Wollongong,Wollongong,37,35-44,High School,Business,Full-time,1026.26,53365.27,125272.71,2021
+63,NSW,Wollongong,Figtree,45,45-54,Bachelor,Business,Part-time,1151.46,59875.93,118822.13,2021
+64,NSW,Kiama,Kiama Downs,18,18-24,Bachelor,Health,Student,627.83,32647.39,58144.12,2021
+65,NSW,Shellharbour,Shellharbour,18,18-24,Bachelor,Business,Full-time,1500.16,78008.45,113818.2,2021
+66,NSW,Wollongong,Corrimal,38,35-44,Bachelor,Engineering,Full-time,1741.06,90535.11,136450.92,2021
+67,NSW,Wollongong,Fairy Meadow,30,25-34,Certificate,Engineering,Full-time,1634.46,84991.82,172790.41,2021
+68,NSW,Wollongong,Wollongong,24,18-24,Diploma,Engineering,Full-time,1692.33,88000.97,200734.44,2021
+69,NSW,Wollongong,Figtree,29,25-34,Bachelor,Business,Full-time,1462.17,76032.6,120868.91,2021
+70,NSW,Wollongong,Unanderra,54,45-54,Diploma,Arts,Full-time,1168.41,60757.11,115685.53,2021
+71,NSW,Wollongong,Fairy Meadow,39,35-44,High School,Business,Full-time,1361.03,70773.72,117158.52,2021
+72,NSW,Wollongong,Wollongong,30,25-34,Bachelor,Computer Science,Full-time,1956.76,101751.46,188798.81,2021
+73,NSW,Wollongong,Wollongong,32,25-34,Diploma,Computer Science,Full-time,1731.36,90030.65,127355.13,2021
+74,NSW,Wollongong,Dapto,37,35-44,Bachelor,Arts,Full-time,1300.13,67606.75,84669.53,2021
+75,NSW,Wollongong,Wollongong,18,18-24,Certificate,Education,Student,454.13,23614.84,46395.91,2021
+76,NSW,Wollongong,Unanderra,44,35-44,High School,Engineering,Full-time,1345.09,69944.48,138967.35,2021
+77,NSW,Wollongong,Figtree,40,35-44,Bachelor,Computer Science,Full-time,2191.32,113948.44,237571.9,2021
+78,NSW,Wollongong,Wollongong,50,45-54,High School,Computer Science,Full-time,1292.6,67215.44,134207.99,2021
+79,NSW,Kiama,Kiama Downs,21,18-24,High School,Education,Student,473.84,24639.5,31473.92,2021
+80,NSW,Wollongong,Port Kembla,46,45-54,High School,Science,Part-time,639.64,33261.35,52686.14,2021
+81,NSW,Wollongong,Warrawong,27,25-34,Diploma,Arts,Part-time,762.93,39672.35,50856.92,2021
+82,NSW,Kiama,Kiama Downs,22,18-24,Bachelor,Business,Student,662.56,34453.3,81200.98,2021
+83,NSW,Wollongong,Fairy Meadow,42,35-44,Diploma,Business,Part-time,925.47,48124.6,71488.83,2021
+84,NSW,Shellharbour,Shellharbour,39,35-44,Postgraduate,Engineering,Full-time,2105.34,109477.6,209421.3,2021
+85,NSW,Wollongong,Dapto,60,55-64,Certificate,Engineering,Part-time,1089.34,56645.46,89240.58,2021
+86,NSW,Shellharbour,Shellharbour,34,25-34,High School,Science,Full-time,983.0,51116.25,104793.08,2021
+87,NSW,Wollongong,Warrawong,37,35-44,Bachelor,Business,Part-time,938.33,48792.99,61787.37,2021
+88,NSW,Wollongong,Fairy Meadow,33,25-34,Bachelor,Business,Full-time,1635.18,85029.25,143008.98,2021
+89,NSW,Wollongong,Unanderra,27,25-34,Certificate,Engineering,Full-time,1600.37,83219.48,115735.85,2021
+90,NSW,Wollongong,Wollongong,18,18-24,High School,Engineering,Part-time,707.14,36771.54,75592.4,2021
+91,NSW,Kiama,Kiama Downs,27,25-34,Certificate,Engineering,Full-time,1466.91,76279.23,104830.7,2021
+92,NSW,Wollongong,Wollongong,27,25-34,Postgraduate,Health,Part-time,1169.66,60822.29,79546.39,2021
+93,NSW,Shellharbour,Shellharbour,18,18-24,Diploma,Business,Part-time,874.17,45456.99,62751.32,2021
+94,NSW,Wollongong,Wollongong,49,45-54,Bachelor,Business,Full-time,1840.5,95706.03,185364.11,2021
+95,NSW,Wollongong,Wollongong,46,45-54,Certificate,Science,Full-time,1562.43,81246.39,171068.68,2021
+96,NSW,Wollongong,Corrimal,39,35-44,Diploma,Business,Full-time,1506.97,78362.37,174372.61,2021
+97,NSW,Kiama,Kiama Downs,31,25-34,Bachelor,Education,Unemployed,277.62,14436.43,20351.53,2021
+98,NSW,Wollongong,Fairy Meadow,33,25-34,Certificate,Computer Science,Full-time,1566.67,81466.93,139563.41,2021
+99,NSW,Wollongong,Figtree,34,25-34,Bachelor,Education,Full-time,1669.17,86796.75,174394.73,2021
+100,NSW,Shellharbour,Shellharbour,40,35-44,Bachelor,Science,Full-time,1515.64,78813.34,144283.81,2021
+101,NSW,Wollongong,Corrimal,55,55-64,High School,Engineering,Full-time,1366.74,71070.47,148267.01,2021
+102,NSW,Wollongong,Figtree,35,35-44,Bachelor,Education,Unemployed,264.64,13761.54,24434.85,2021
+103,NSW,Wollongong,Warrawong,39,35-44,Diploma,Business,Full-time,1551.57,80681.76,101994.54,2021
+104,NSW,Kiama,Kiama Downs,45,45-54,Postgraduate,Science,Full-time,1879.33,97724.97,145306.16,2021
+105,NSW,Wollongong,Wollongong,37,35-44,Bachelor,Science,Full-time,1551.78,80692.78,151836.53,2021
+106,NSW,Wollongong,Corrimal,31,25-34,Diploma,Business,Full-time,1520.73,79077.84,175724.13,2021
+107,NSW,Wollongong,Dapto,33,25-34,Postgraduate,Arts,Full-time,1548.18,80505.38,138351.11,2021
+108,NSW,Wollongong,Dapto,22,18-24,Certificate,Health,Unemployed,238.71,12413.02,24479.41,2021
+109,NSW,Wollongong,Figtree,30,25-34,Diploma,Arts,Full-time,1254.1,65213.45,136947.47,2021
+110,NSW,Wollongong,Fairy Meadow,18,18-24,Certificate,Education,Full-time,1037.29,53939.22,127643.59,2021
+111,NSW,Wollongong,Corrimal,37,35-44,Diploma,Health,Full-time,1597.31,83060.09,198540.3,2021
+112,NSW,Shellharbour,Shellharbour,31,25-34,Bachelor,Business,Part-time,1058.58,55046.24,98317.55,2021
+113,NSW,Wollongong,Fairy Meadow,54,45-54,Certificate,Health,Full-time,1255.33,65277.4,150290.45,2021
+114,NSW,Wollongong,Figtree,54,45-54,Certificate,Arts,Full-time,1115.16,57988.51,134406.37,2021
+115,NSW,Wollongong,Figtree,41,35-44,Certificate,Health,Unemployed,220,11440,20157.86,2021
+116,NSW,Wollongong,Wollongong,26,25-34,Bachelor,Health,Full-time,1611.5,83797.79,130072.75,2021
+117,NSW,Wollongong,Wollongong,31,25-34,Certificate,Arts,Full-time,950.14,49407.05,102810.21,2021
+118,NSW,Wollongong,Unanderra,41,35-44,Bachelor,Arts,Unemployed,220,11440,20239.2,2021
+119,NSW,Wollongong,Wollongong,20,18-24,Bachelor,Arts,Part-time,822.55,42772.57,77308.81,2021
+120,NSW,Wollongong,Warrawong,34,25-34,Bachelor,Computer Science,Full-time,1773.58,92225.95,217791.99,2021
+121,NSW,Wollongong,Dapto,30,25-34,Postgraduate,Arts,Part-time,899.81,46789.93,76034.19,2021
+122,NSW,Wollongong,Dapto,33,25-34,Postgraduate,Computer Science,Full-time,1967.34,102301.85,198358.31,2021
+123,NSW,Shellharbour,Shellharbour,56,55-64,Diploma,Computer Science,Full-time,1959.78,101908.74,228349.37,2021
+124,NSW,Wollongong,Warrawong,28,25-34,High School,Arts,Full-time,522.44,27166.8,43970.86,2021
+125,NSW,Wollongong,Wollongong,21,18-24,Bachelor,Computer Science,Full-time,1832.83,95307.41,213350.35,2021
+126,NSW,Wollongong,Corrimal,38,35-44,Certificate,Business,Full-time,1695.64,88173.41,129540.7,2021
+127,NSW,Wollongong,Wollongong,45,45-54,Bachelor,Computer Science,Full-time,1835.87,95465.13,151021.73,2021
+128,NSW,Wollongong,Figtree,28,25-34,Certificate,Arts,Full-time,949.37,49367.31,80511.49,2021
+129,NSW,Wollongong,Warrawong,38,35-44,Bachelor,Science,Full-time,1766.81,91874.3,217965.4,2021
+130,NSW,Wollongong,Corrimal,34,25-34,Bachelor,Education,Full-time,1733.2,90126.49,171962.08,2021
+131,NSW,Wollongong,Warrawong,45,45-54,Bachelor,Health,Full-time,1668.18,86745.44,168786.89,2021
+132,NSW,Wollongong,Corrimal,28,25-34,Bachelor,Arts,Part-time,743.19,38645.74,88083.47,2021
+133,NSW,Wollongong,Corrimal,32,25-34,Bachelor,Education,Full-time,1682.62,87496.14,132896.85,2021
+134,NSW,Wollongong,Unanderra,39,35-44,Diploma,Science,Full-time,1532.05,79666.36,182584.04,2021
+135,NSW,Shellharbour,Shellharbour,36,35-44,Diploma,Arts,Part-time,918.67,47770.64,75162.03,2021
+136,NSW,Wollongong,Wollongong,43,35-44,Postgraduate,Arts,Part-time,1104.05,57410.68,136346.23,2021
+137,NSW,Kiama,Kiama Downs,40,35-44,Bachelor,Computer Science,Full-time,1921.15,99899.96,171676.34,2021
+138,NSW,Wollongong,Corrimal,29,25-34,Bachelor,Science,Full-time,1444.51,75114.38,108335.78,2021
+139,NSW,Wollongong,Wollongong,48,45-54,Postgraduate,Engineering,Full-time,2163.56,112505.1,245240.77,2021
+140,NSW,Shellharbour,Shellharbour,33,25-34,Certificate,Science,Full-time,1402.38,72923.93,128767.68,2021
+141,NSW,Wollongong,Wollongong,41,35-44,Diploma,Education,Part-time,899.52,46775.15,109101.53,2021
+142,NSW,Wollongong,Dapto,36,35-44,Diploma,Computer Science,Full-time,1683.55,87544.79,145337.03,2021
+143,NSW,Kiama,Kiama Downs,48,45-54,Diploma,Science,Part-time,1007.23,52376.05,66737.21,2021
+144,NSW,Wollongong,Corrimal,18,18-24,Certificate,Business,Full-time,1159.66,60302.15,78555.59,2021
+145,NSW,Shellharbour,Shellharbour,20,18-24,Diploma,Health,Full-time,1418.66,73770.54,157388.96,2021
+146,NSW,Wollongong,Fairy Meadow,47,45-54,High School,Arts,Full-time,1117.05,58086.77,82479.68,2021
+147,NSW,Shellharbour,Shellharbour,33,25-34,Postgraduate,Computer Science,Part-time,1398.54,72724.19,96785.71,2021
+148,NSW,Wollongong,Wollongong,36,35-44,Bachelor,Computer Science,Full-time,2072.31,107760.36,230335.71,2021
+149,NSW,Wollongong,Fairy Meadow,33,25-34,High School,Arts,Full-time,947.42,49265.9,102575.62,2021
+150,NSW,Wollongong,Warrawong,39,35-44,High School,Health,Unemployed,220,11440,13776.12,2021
+151,NSW,Wollongong,Port Kembla,46,45-54,Diploma,Science,Full-time,1424.92,74096.05,129573.79,2021
+152,NSW,Wollongong,Dapto,31,25-34,Postgraduate,Computer Science,Full-time,2019.77,105027.95,200642.44,2021
+153,NSW,Wollongong,Wollongong,34,25-34,Bachelor,Engineering,Unemployed,327.65,17037.96,30893.16,2021
+154,NSW,Wollongong,Warrawong,32,25-34,Bachelor,Arts,Full-time,1318.27,68549.95,144722.89,2021
+155,NSW,Wollongong,Unanderra,39,35-44,Certificate,Business,Full-time,1548.36,80514.88,134458.81,2021
+156,NSW,Wollongong,Wollongong,21,18-24,Certificate,Engineering,Student,680.32,35376.7,43651.9,2021
+157,NSW,Shellharbour,Shellharbour,41,35-44,Bachelor,Arts,Full-time,1512.9,78670.71,148143.34,2021
+158,NSW,Wollongong,Figtree,34,25-34,Diploma,Education,Part-time,904.43,47030.48,105118.55,2021
+159,NSW,Wollongong,Unanderra,52,45-54,Certificate,Health,Full-time,1459.94,75916.8,149625.97,2021
+160,NSW,Wollongong,Fairy Meadow,55,55-64,Diploma,Arts,Full-time,1594.79,82928.99,179045.9,2021
+161,NSW,Shellharbour,Shellharbour,58,55-64,Bachelor,Health,Full-time,1855.7,96496.42,223037.51,2021
+162,NSW,Wollongong,Port Kembla,36,35-44,Bachelor,Engineering,Full-time,1918.24,99748.6,115472.2,2021
+163,NSW,Shellharbour,Shellharbour,25,25-34,Certificate,Education,Full-time,1114.84,57971.88,120734.55,2021
+164,NSW,Wollongong,Fairy Meadow,27,25-34,Diploma,Education,Part-time,871.03,45293.58,84223.04,2021
+165,NSW,Wollongong,Wollongong,43,35-44,Bachelor,Education,Full-time,1713.8,89117.35,176222.73,2021
+166,NSW,Wollongong,Warrawong,28,25-34,Bachelor,Computer Science,Full-time,1875.14,97507.3,146656.64,2021
+167,NSW,Wollongong,Corrimal,19,18-24,High School,Business,Part-time,654.06,34010.99,39439.45,2021
+168,NSW,Wollongong,Dapto,38,35-44,Certificate,Business,Full-time,1459.28,75882.4,158121.3,2021
+169,NSW,Wollongong,Wollongong,23,18-24,Bachelor,Arts,Part-time,920.04,47842.3,59328.96,2021
+170,NSW,Shellharbour,Shellharbour,39,35-44,Postgraduate,Arts,Full-time,1731.13,90018.84,168042.63,2021
+171,NSW,Wollongong,Unanderra,31,25-34,High School,Business,Part-time,717.56,37312.95,71739.98,2021
+172,NSW,Shellharbour,Shellharbour,41,35-44,Bachelor,Engineering,Full-time,1883.1,97921.31,176743.37,2021
+173,NSW,Wollongong,Dapto,32,25-34,Diploma,Engineering,Full-time,1718.55,89364.67,115506.81,2021
+174,NSW,Wollongong,Figtree,46,45-54,Bachelor,Arts,Part-time,915.12,47586.14,68777.97,2021
+175,NSW,Wollongong,Wollongong,42,35-44,Bachelor,Health,Full-time,1936.12,100678.08,213040.87,2021
+176,NSW,Wollongong,Warrawong,37,35-44,Diploma,Science,Full-time,1219.38,63407.85,123272.65,2021
+177,NSW,Wollongong,Corrimal,48,45-54,Certificate,Computer Science,Full-time,1619.02,84189.11,128685.2,2021
+178,NSW,Wollongong,Fairy Meadow,50,45-54,Certificate,Business,Full-time,1603.36,83374.5,182558.54,2021
+179,NSW,Wollongong,Wollongong,52,45-54,Bachelor,Business,Full-time,1739.28,90442.51,166676.09,2021
+180,NSW,Wollongong,Port Kembla,47,45-54,Bachelor,Health,Full-time,1692.18,87993.43,153507.73,2021
+181,NSW,Wollongong,Wollongong,42,35-44,Postgraduate,Engineering,Part-time,1384.62,72000.39,128210.1,2021
+182,NSW,Wollongong,Wollongong,37,35-44,Diploma,Health,Full-time,1685.76,87659.77,141663.89,2021
+183,NSW,Wollongong,Fairy Meadow,27,25-34,Bachelor,Arts,Part-time,890.41,46301.52,57061.53,2021
+184,NSW,Wollongong,Wollongong,32,25-34,Bachelor,Health,Student,721.64,37525.4,84116.92,2021
+185,NSW,Wollongong,Dapto,31,25-34,Diploma,Science,Full-time,1355.08,70464.15,115557.51,2021
+186,NSW,Wollongong,Figtree,46,45-54,Diploma,Arts,Part-time,817.64,42517.25,84509.22,2021
+187,NSW,Wollongong,Port Kembla,35,35-44,Diploma,Education,Full-time,1201.95,62501.46,100145.16,2021
+188,NSW,Wollongong,Dapto,40,35-44,Postgraduate,Business,Full-time,2079.45,108131.29,142944.88,2021
+189,NSW,Wollongong,Wollongong,40,35-44,Bachelor,Arts,Part-time,907.09,47168.9,56469.87,2021
+190,NSW,Wollongong,Dapto,37,35-44,Diploma,Engineering,Part-time,991.21,51543.04,108955.39,2021
+191,NSW,Wollongong,Port Kembla,43,35-44,Diploma,Education,Full-time,1567.05,81486.67,138955.01,2021
+192,NSW,Wollongong,Fairy Meadow,36,35-44,Diploma,Business,Part-time,897.14,46651.38,80999.37,2021
+193,NSW,Shellharbour,Shellharbour,18,18-24,Postgraduate,Business,Full-time,2050.8,106641.51,173542.06,2021
+194,NSW,Wollongong,Figtree,58,55-64,Bachelor,Computer Science,Full-time,2124.49,110473.25,215585.66,2021
+195,NSW,Shellharbour,Shellharbour,31,25-34,Bachelor,Arts,Full-time,1374.24,71460.42,150345.29,2021
+196,NSW,Wollongong,Fairy Meadow,42,35-44,Diploma,Science,Full-time,1499.02,77949.22,133597.95,2021
+197,NSW,Wollongong,Dapto,40,35-44,Diploma,Engineering,Unemployed,271.3,14107.57,22835.09,2021
+198,NSW,Wollongong,Wollongong,57,55-64,Bachelor,Arts,Full-time,1565.4,81400.75,122801.11,2021
+199,NSW,Wollongong,Port Kembla,34,25-34,Bachelor,Business,Full-time,1638.13,85182.78,106396.04,2021
+200,NSW,Wollongong,Fairy Meadow,44,35-44,Bachelor,Health,Full-time,1654.67,86042.82,129935.59,2021
+201,NSW,Wollongong,Dapto,48,45-54,Bachelor,Business,Full-time,1853.01,96356.34,219830.6,2021
+202,NSW,Wollongong,Figtree,51,45-54,Certificate,Engineering,Full-time,1692.89,88030.23,168887.05,2021
+203,NSW,Wollongong,Fairy Meadow,21,18-24,High School,Science,Full-time,1066.76,55471.29,100268.48,2021
+204,NSW,Wollongong,Figtree,52,45-54,Diploma,Health,Full-time,1655.83,86103.03,204606.57,2021
+205,NSW,Wollongong,Fairy Meadow,58,55-64,Certificate,Education,Full-time,1502.55,78132.58,165201.71,2021
+206,NSW,Wollongong,Unanderra,35,35-44,Diploma,Arts,Full-time,1265.39,65800.25,139755.02,2021
+207,NSW,Wollongong,Warrawong,31,25-34,Bachelor,Computer Science,Part-time,1059.13,55074.65,94844.02,2021
+208,NSW,Wollongong,Fairy Meadow,44,35-44,High School,Science,Full-time,1206.76,62751.27,149749.83,2021
+209,NSW,Wollongong,Figtree,36,35-44,Certificate,Business,Part-time,1003.61,52187.61,116495.67,2021
+210,NSW,Wollongong,Dapto,45,45-54,Postgraduate,Education,Part-time,1230.71,63997.1,104526.84,2021
+211,NSW,Kiama,Kiama Downs,22,18-24,Bachelor,Business,Student,740.41,38501.38,79268.63,2021
+212,NSW,Wollongong,Wollongong,19,18-24,Diploma,Business,Full-time,1306.11,67917.85,134215.8,2021
+213,NSW,Wollongong,Dapto,26,25-34,Bachelor,Engineering,Full-time,1666.99,86683.5,193958.37,2021
+214,NSW,Wollongong,Dapto,46,45-54,Postgraduate,Science,Full-time,1961.88,102017.91,198617.71,2021
+215,NSW,Wollongong,Dapto,42,35-44,Postgraduate,Computer Science,Full-time,2075.24,107912.66,229491.38,2021
+216,NSW,Wollongong,Wollongong,56,55-64,Diploma,Business,Full-time,1858.42,96638.06,184227.75,2021
+217,NSW,Wollongong,Corrimal,47,45-54,Bachelor,Health,Full-time,1760.42,91541.71,150818.86,2021
+218,NSW,Wollongong,Corrimal,37,35-44,Bachelor,Business,Full-time,1810.89,94166.25,174404.45,2021
+219,NSW,Wollongong,Fairy Meadow,36,35-44,Postgraduate,Engineering,Student,1022.94,53192.89,93832.27,2021
+220,NSW,Wollongong,Wollongong,44,35-44,Postgraduate,Business,Full-time,1999.9,103995.04,208240.87,2021
+221,NSW,Shellharbour,Shellharbour,32,25-34,High School,Health,Part-time,748.61,38927.94,86194.34,2021
+222,NSW,Wollongong,Unanderra,52,45-54,Bachelor,Business,Full-time,1791.6,93163.31,130542.81,2021
+223,NSW,Wollongong,Wollongong,37,35-44,Diploma,Business,Part-time,976.62,50784.12,93420.36,2021
+224,NSW,Wollongong,Corrimal,45,45-54,Postgraduate,Education,Full-time,1992.23,103595.8,218737.94,2021
+225,NSW,Wollongong,Port Kembla,65,65+,Bachelor,Business,Full-time,2073.71,107832.9,170445.38,2021
+226,NSW,Shellharbour,Shellharbour,40,35-44,Certificate,Science,Full-time,1180.61,61391.51,140487.73,2021
+227,NSW,Wollongong,Wollongong,41,35-44,Certificate,Business,Part-time,952.72,49541.4,78400.7,2021
+228,NSW,Shellharbour,Shellharbour,55,55-64,Certificate,Education,Full-time,1291.66,67166.52,87750.56,2021
+229,NSW,Wollongong,Dapto,23,18-24,Certificate,Science,Full-time,1136.39,59092.23,116613.56,2021
+230,NSW,Wollongong,Unanderra,18,18-24,Diploma,Arts,Full-time,939.42,48850.02,58953.54,2021
+231,NSW,Wollongong,Corrimal,21,18-24,Bachelor,Business,Student,687.25,35736.85,63345.27,2021
+232,NSW,Wollongong,Corrimal,29,25-34,Diploma,Arts,Part-time,924.64,48081.23,73169.65,2021
+233,NSW,Wollongong,Wollongong,49,45-54,Diploma,Engineering,Full-time,1882.48,97888.75,150819.95,2021
+234,NSW,Wollongong,Unanderra,34,25-34,Postgraduate,Computer Science,Full-time,1952.88,101549.68,188076.51,2021
+235,NSW,Wollongong,Dapto,27,25-34,Certificate,Computer Science,Full-time,1541.8,80173.48,130697.8,2021
+236,NSW,Wollongong,Corrimal,37,35-44,Certificate,Business,Full-time,1662.27,86438.11,133191.93,2021
+237,NSW,Wollongong,Unanderra,22,18-24,Diploma,Business,Full-time,1418.57,73765.77,171987.93,2021
+238,NSW,Wollongong,Figtree,45,45-54,Certificate,Computer Science,Full-time,1706.64,88745.48,199936.84,2021
+239,NSW,Wollongong,Corrimal,22,18-24,Bachelor,Business,Student,739.96,38477.86,79240.74,2021
+240,NSW,Wollongong,Unanderra,28,25-34,Bachelor,Engineering,Full-time,1866.59,97062.91,120543.86,2021
+241,NSW,Wollongong,Figtree,37,35-44,Postgraduate,Education,Full-time,1775.19,92309.78,218668.34,2021
+242,NSW,Wollongong,Dapto,40,35-44,Postgraduate,Education,Full-time,1754.11,91213.52,162944.11,2021
+243,NSW,Wollongong,Figtree,43,35-44,Certificate,Health,Full-time,1454.3,75623.38,144276.22,2021
+244,NSW,Wollongong,Figtree,29,25-34,Certificate,Science,Part-time,871.67,45326.78,69079.95,2021
+245,NSW,Wollongong,Dapto,43,35-44,Bachelor,Engineering,Part-time,1094.67,56922.76,91671.1,2021
+246,NSW,Wollongong,Corrimal,52,45-54,Bachelor,Education,Full-time,1721.99,89543.36,105957.45,2021
+247,NSW,Wollongong,Warrawong,57,55-64,Bachelor,Health,Part-time,1109.13,57674.59,108393.87,2021
+248,NSW,Wollongong,Wollongong,25,25-34,Bachelor,Computer Science,Part-time,1102.4,57324.56,68185.45,2021
+249,NSW,Shellharbour,Shellharbour,38,35-44,Certificate,Engineering,Full-time,1565.95,81429.17,135414.41,2021
+250,NSW,Wollongong,Port Kembla,58,55-64,Bachelor,Computer Science,Full-time,2024.3,105263.42,148334.8,2021
+251,NSW,Wollongong,Dapto,29,25-34,Diploma,Engineering,Student,659.34,34285.7,54099.7,2021
+252,NSW,Wollongong,Dapto,39,35-44,Bachelor,Education,Full-time,1400.11,72805.55,101223.76,2021
+253,NSW,Wollongong,Fairy Meadow,28,25-34,Postgraduate,Engineering,Full-time,2040.43,106102.34,149508.52,2021
+254,NSW,Wollongong,Unanderra,32,25-34,Postgraduate,Arts,Full-time,1748.43,90918.41,118406.92,2021
+255,NSW,Wollongong,Corrimal,18,18-24,Bachelor,Science,Student,772.42,40165.64,60773.26,2021
+256,NSW,Wollongong,Fairy Meadow,34,25-34,Diploma,Engineering,Full-time,1577.14,82011.06,115027.49,2021
+257,NSW,Wollongong,Figtree,53,45-54,High School,Health,Full-time,1230.33,63977.29,92963.64,2021
+258,NSW,Wollongong,Corrimal,20,18-24,High School,Business,Student,457.13,23770.86,30324.04,2021
+259,NSW,Wollongong,Port Kembla,52,45-54,Postgraduate,Business,Unemployed,340.31,17696.13,39780.89,2021
+260,NSW,Wollongong,Warrawong,46,45-54,Certificate,Education,Student,718.58,37366.0,47149.39,2021
+261,NSW,Wollongong,Figtree,18,18-24,Bachelor,Science,Full-time,1448.87,75341.18,169729.08,2021
+262,NSW,Wollongong,Wollongong,70,65+,Diploma,Health,Unemployed,249.78,12988.57,30557.74,2021
+263,NSW,Shellharbour,Shellharbour,38,35-44,Bachelor,Computer Science,Unemployed,315.13,16386.64,24673.41,2021
+264,NSW,Kiama,Kiama Downs,23,18-24,Postgraduate,Arts,Full-time,1573.37,81815.01,113805.84,2021
+265,NSW,Wollongong,Wollongong,43,35-44,Certificate,Engineering,Part-time,1081.53,56239.34,120265.56,2021
+266,NSW,Wollongong,Figtree,37,35-44,Bachelor,Science,Part-time,984.27,51181.93,91825.54,2021
+267,NSW,Wollongong,Wollongong,33,25-34,Certificate,Business,Full-time,1348.96,70145.69,103533.75,2021
+268,NSW,Wollongong,Fairy Meadow,37,35-44,Certificate,Education,Full-time,994.26,51701.37,101701.97,2021
+269,NSW,Wollongong,Corrimal,42,35-44,Certificate,Business,Full-time,1489.9,77475.04,175782.97,2021
+270,NSW,Wollongong,Unanderra,34,25-34,Postgraduate,Engineering,Full-time,2145.63,111572.64,158869.49,2021
+271,NSW,Wollongong,Wollongong,48,45-54,Bachelor,Business,Full-time,2044.44,106310.68,184824.85,2021
+272,NSW,Wollongong,Figtree,32,25-34,Certificate,Arts,Part-time,626.03,32553.78,40768.33,2021
+273,NSW,Wollongong,Warrawong,35,35-44,Bachelor,Computer Science,Full-time,1857.63,96596.91,172122.05,2021
+274,NSW,Wollongong,Figtree,43,35-44,Diploma,Computer Science,Full-time,1942.52,101011.11,189793.27,2021
+275,NSW,Wollongong,Wollongong,18,18-24,Diploma,Health,Part-time,850.51,44226.27,54052.06,2021
+276,NSW,Wollongong,Warrawong,43,35-44,Diploma,Arts,Part-time,676.3,35167.82,65865.43,2021
+277,NSW,Wollongong,Wollongong,34,25-34,Postgraduate,Science,Full-time,1956.1,101717.18,235701.03,2021
+278,NSW,Wollongong,Wollongong,19,18-24,Bachelor,Science,Student,736.34,38289.48,64152.21,2021
+279,NSW,Kiama,Kiama Downs,19,18-24,Bachelor,Business,Student,800.12,41606.26,82265.59,2021
+280,NSW,Wollongong,Figtree,30,25-34,Certificate,Health,Full-time,1227.82,63846.7,131512.87,2021
+281,NSW,Wollongong,Fairy Meadow,39,35-44,Certificate,Education,Full-time,1310.56,68149.2,123685.15,2021
+282,NSW,Wollongong,Port Kembla,37,35-44,Certificate,Science,Part-time,875.82,45542.45,58797.84,2021
+283,NSW,Wollongong,Port Kembla,19,18-24,Bachelor,Computer Science,Full-time,1889.39,98248.39,125376.82,2021
+284,NSW,Wollongong,Wollongong,21,18-24,High School,Arts,Part-time,421.7,21928.53,31641.21,2021
+285,NSW,Wollongong,Fairy Meadow,39,35-44,Diploma,Engineering,Part-time,1053.44,54779.03,113085.66,2021
+286,NSW,Wollongong,Dapto,22,18-24,Certificate,Business,Full-time,1148.51,59722.65,117968.08,2021
+287,NSW,Wollongong,Fairy Meadow,35,35-44,Postgraduate,Arts,Student,787.25,40936.79,79110.0,2021
+288,NSW,Wollongong,Warrawong,18,18-24,Bachelor,Education,Student,625.43,32522.29,50358.1,2021
+289,NSW,Wollongong,Dapto,43,35-44,Bachelor,Business,Part-time,1156.31,60128.27,91750.96,2021
+290,NSW,Wollongong,Unanderra,46,45-54,Bachelor,Science,Full-time,1467.9,76330.85,100574.74,2021
+291,NSW,Wollongong,Fairy Meadow,42,35-44,Postgraduate,Arts,Full-time,1937.72,100761.29,207138.1,2021
+292,NSW,Wollongong,Wollongong,34,25-34,Bachelor,Arts,Full-time,1633.38,84935.8,178545.29,2021
+293,NSW,Wollongong,Unanderra,24,18-24,Postgraduate,Engineering,Unemployed,312.07,16227.73,18972.93,2021
+294,NSW,Shellharbour,Shellharbour,42,35-44,Postgraduate,Business,Full-time,2037.85,105968.22,201922.65,2021
+295,NSW,Wollongong,Fairy Meadow,50,45-54,Bachelor,Business,Full-time,1806.69,93947.65,150229.28,2021
+296,NSW,Wollongong,Fairy Meadow,22,18-24,High School,Science,Part-time,604.92,31455.89,69192.4,2021
+297,NSW,Shellharbour,Shellharbour,28,25-34,Bachelor,Engineering,Full-time,1881.05,97814.67,144371.28,2021
+298,NSW,Shellharbour,Shellharbour,26,25-34,Certificate,Business,Full-time,1258.48,65440.97,143427.19,2021
+299,NSW,Wollongong,Warrawong,26,25-34,Certificate,Arts,Unemployed,220,11440,22332.23,2021
+300,NSW,Wollongong,Warrawong,47,45-54,Certificate,Education,Full-time,1498.05,77898.63,178864.93,2021
+301,NSW,Wollongong,Figtree,34,25-34,High School,Arts,Unemployed,220,11440,22711.48,2021
+302,NSW,Wollongong,Unanderra,18,18-24,High School,Education,Full-time,986.69,51308.06,91439.49,2021
+303,NSW,Wollongong,Dapto,23,18-24,Bachelor,Business,Full-time,1471.0,76491.77,88597.78,2021
+304,NSW,Wollongong,Figtree,51,45-54,Certificate,Science,Full-time,1468.96,76385.97,165486.13,2021
+305,NSW,Wollongong,Corrimal,46,45-54,High School,Computer Science,Full-time,1261.02,65572.89,91140.75,2021
+306,NSW,Wollongong,Figtree,40,35-44,Diploma,Business,Full-time,1517.19,78893.71,146446.66,2021
+307,NSW,Kiama,Kiama Downs,39,35-44,Bachelor,Health,Part-time,1196.64,62225.35,130641.03,2021
+308,NSW,Wollongong,Wollongong,25,25-34,High School,Computer Science,Full-time,1453.71,75593.06,134164.3,2021
+309,NSW,Wollongong,Warrawong,40,35-44,Bachelor,Computer Science,Full-time,1797.59,93474.44,112467.48,2021
+310,NSW,Wollongong,Fairy Meadow,53,45-54,Diploma,Computer Science,Full-time,1771.1,92097.4,212466.96,2021
+311,NSW,Shellharbour,Shellharbour,34,25-34,Postgraduate,Engineering,Unemployed,334.87,17413.26,32803.01,2021
+312,NSW,Wollongong,Unanderra,34,25-34,High School,Engineering,Full-time,1162.35,60442.18,132568.63,2021
+313,NSW,Wollongong,Dapto,45,45-54,Bachelor,Computer Science,Unemployed,311.81,16213.88,33322.84,2021
+314,NSW,Wollongong,Figtree,40,35-44,Diploma,Arts,Full-time,1297.6,67474.98,142457.03,2021
+315,NSW,Kiama,Kiama Downs,20,18-24,High School,Engineering,Unemployed,220,11440,20171.63,2021
+316,NSW,Wollongong,Dapto,48,45-54,Bachelor,Health,Full-time,1724.88,89693.72,172505.24,2021
+317,NSW,Wollongong,Port Kembla,35,35-44,Certificate,Education,Full-time,1185.68,61655.18,127907.93,2021
+318,NSW,Wollongong,Dapto,37,35-44,Certificate,Business,Full-time,1394.6,72519.24,95408.76,2021
+319,NSW,Wollongong,Wollongong,22,18-24,Certificate,Computer Science,Part-time,985.94,51268.85,64923.3,2021
+320,NSW,Wollongong,Figtree,31,25-34,Certificate,Business,Full-time,1478.66,76890.39,175034.82,2021
+321,NSW,Shellharbour,Shellharbour,52,45-54,Certificate,Business,Full-time,1530.63,79592.66,121491.36,2021
+322,NSW,Wollongong,Warrawong,48,45-54,Diploma,Health,Full-time,1620.62,84272.07,123426.96,2021
+323,NSW,Wollongong,Fairy Meadow,25,25-34,Certificate,Computer Science,Full-time,1440.08,74883.92,174931.03,2021
+324,NSW,Wollongong,Dapto,21,18-24,Certificate,Business,Student,492.52,25611.07,56968.89,2021
+325,NSW,Kiama,Kiama Downs,43,35-44,Postgraduate,Engineering,Full-time,2295.65,119373.57,281210.5,2021
+326,NSW,Kiama,Kiama Downs,32,25-34,Diploma,Health,Full-time,1685.68,87655.46,142007.9,2021
+327,NSW,Wollongong,Port Kembla,32,25-34,Bachelor,Health,Full-time,1673.77,87036.04,174258.4,2021
+328,NSW,Wollongong,Figtree,49,45-54,Bachelor,Business,Full-time,1826.14,94959.22,191441.98,2021
+329,NSW,Wollongong,Port Kembla,40,35-44,Diploma,Education,Full-time,1310.93,68168.32,134518.51,2021
+330,NSW,Wollongong,Unanderra,38,35-44,Postgraduate,Business,Full-time,1955.37,101679.1,181320.87,2021
+331,NSW,Shellharbour,Shellharbour,31,25-34,Bachelor,Engineering,Part-time,1040.15,54087.73,98500.92,2021
+332,NSW,Wollongong,Corrimal,54,45-54,Bachelor,Engineering,Full-time,2134.55,110996.37,133791.79,2021
+333,NSW,Kiama,Kiama Downs,31,25-34,Bachelor,Science,Full-time,1519.15,78995.99,91886.93,2021
+334,NSW,Wollongong,Fairy Meadow,22,18-24,Diploma,Health,Part-time,866.31,45048.02,73830.0,2021
+335,NSW,Wollongong,Port Kembla,24,18-24,Diploma,Computer Science,Full-time,1580.3,82175.76,137231.0,2021
+336,NSW,Kiama,Kiama Downs,58,55-64,Certificate,Business,Full-time,1826.06,94954.87,133751.92,2021
+337,NSW,Wollongong,Warrawong,24,18-24,Bachelor,Engineering,Full-time,1724.23,89659.84,193910.25,2021
+338,NSW,Wollongong,Wollongong,47,45-54,Bachelor,Computer Science,Unemployed,312.99,16275.51,23679.1,2021
+339,NSW,Wollongong,Wollongong,45,45-54,Postgraduate,Engineering,Full-time,2368.87,123181.38,170059.87,2021
+340,NSW,Wollongong,Corrimal,34,25-34,Bachelor,Engineering,Full-time,1862.08,96828.25,158415.34,2021
+341,NSW,Wollongong,Unanderra,42,35-44,Bachelor,Computer Science,Full-time,2194.8,114129.51,255647.16,2021
+342,NSW,Wollongong,Wollongong,30,25-34,Certificate,Arts,Full-time,1206.88,62757.93,122308.04,2021
+343,NSW,Wollongong,Figtree,24,18-24,Diploma,Arts,Full-time,1057.27,54977.89,119146.6,2021
+344,NSW,Wollongong,Unanderra,32,25-34,High School,Computer Science,Full-time,1520.38,79059.61,121097.58,2021
+345,NSW,Wollongong,Wollongong,32,25-34,Diploma,Computer Science,Full-time,1647.47,85668.19,118409.9,2021
+346,NSW,Wollongong,Corrimal,30,25-34,Postgraduate,Health,Full-time,1742.03,90585.75,120059.69,2021
+347,NSW,Wollongong,Dapto,33,25-34,Diploma,Computer Science,Full-time,1738.07,90379.72,196035.42,2021
+348,NSW,Kiama,Kiama Downs,22,18-24,Bachelor,Business,Student,736.74,38310.68,67460.29,2021
+349,NSW,Wollongong,Wollongong,56,55-64,Certificate,Engineering,Full-time,1787.13,92930.51,126409.77,2021
+350,NSW,Wollongong,Warrawong,36,35-44,Diploma,Computer Science,Full-time,1528.73,79493.75,168438.62,2021
+351,NSW,Wollongong,Port Kembla,22,18-24,High School,Education,Part-time,658.85,34260.42,81787.14,2021
+352,NSW,Wollongong,Wollongong,46,45-54,Certificate,Science,Full-time,1262.6,65655.45,104111.24,2021
+353,NSW,Wollongong,Port Kembla,18,18-24,Bachelor,Engineering,Student,820.93,42688.37,80463.51,2021
+354,NSW,Wollongong,Dapto,32,25-34,Certificate,Computer Science,Full-time,1402.28,72918.69,102718.98,2021
+355,NSW,Wollongong,Wollongong,31,25-34,Bachelor,Engineering,Part-time,1197.58,62274.03,94137.57,2021
+356,NSW,Wollongong,Fairy Meadow,58,55-64,Bachelor,Computer Science,Unemployed,305.48,15884.75,33868.09,2021
+357,NSW,Shellharbour,Shellharbour,61,55-64,High School,Arts,Full-time,1088.62,56608.42,115438.36,2021
+358,NSW,Wollongong,Port Kembla,38,35-44,Diploma,Health,Full-time,1331.25,69224.97,115452.11,2021
+359,NSW,Wollongong,Warrawong,20,18-24,High School,Health,Full-time,765.01,39780.54,92307.56,2021
+360,NSW,Wollongong,Dapto,47,45-54,High School,Arts,Part-time,572.97,29794.37,61485.6,2021
+361,NSW,Wollongong,Warrawong,31,25-34,High School,Health,Full-time,951.03,49453.61,83430.91,2021
+362,NSW,Wollongong,Fairy Meadow,34,25-34,Diploma,Health,Full-time,1738.76,90415.43,158830.28,2021
+363,NSW,Wollongong,Dapto,35,35-44,High School,Arts,Full-time,814.54,42356.14,55287.32,2021
+364,NSW,Shellharbour,Shellharbour,36,35-44,Postgraduate,Engineering,Full-time,2124.59,110478.75,145267.55,2021
+365,NSW,Wollongong,Corrimal,52,45-54,Certificate,Education,Full-time,1646.44,85614.65,138250.94,2021
+366,NSW,Shellharbour,Shellharbour,43,35-44,Certificate,Education,Full-time,1429.98,74358.96,146439.31,2021
+367,NSW,Wollongong,Unanderra,50,45-54,High School,Engineering,Full-time,1424.93,74096.48,86071.11,2021
+368,NSW,Wollongong,Corrimal,51,45-54,Diploma,Computer Science,Full-time,1596.88,83037.86,135255.17,2021
+369,NSW,Wollongong,Unanderra,45,45-54,Postgraduate,Computer Science,Part-time,1457.89,75810.33,158553.3,2021
+370,NSW,Wollongong,Wollongong,43,35-44,Diploma,Computer Science,Full-time,1878.05,97658.36,166031.35,2021
+371,NSW,Wollongong,Unanderra,32,25-34,Diploma,Education,Part-time,813.72,42313.44,53245.55,2021
+372,NSW,Wollongong,Wollongong,37,35-44,Diploma,Science,Full-time,1346.87,70037.17,92784.38,2021
+373,NSW,Wollongong,Fairy Meadow,50,45-54,Bachelor,Health,Part-time,1187.88,61769.92,124348.72,2021
+374,NSW,Shellharbour,Shellharbour,31,25-34,Bachelor,Business,Part-time,996.77,51832.03,78755.02,2021
+375,NSW,Wollongong,Wollongong,60,55-64,Diploma,Computer Science,Full-time,1851.39,96272.5,182187.25,2021
+376,NSW,Wollongong,Figtree,70,65+,Postgraduate,Computer Science,Part-time,1485.31,77235.88,143695.46,2021
+377,NSW,Wollongong,Dapto,28,25-34,Postgraduate,Arts,Full-time,1410.26,73333.41,90523.91,2021
+378,NSW,Wollongong,Fairy Meadow,41,35-44,Bachelor,Business,Full-time,1813.5,94301.78,167509.31,2021
+379,NSW,Wollongong,Dapto,35,35-44,Diploma,Health,Full-time,1426.49,74177.47,114039.23,2021
+380,NSW,Wollongong,Figtree,43,35-44,Diploma,Business,Full-time,1839.67,95662.8,209803.64,2021
+381,NSW,Wollongong,Corrimal,54,45-54,Bachelor,Arts,Full-time,1680.01,87360.58,109879.17,2021
+382,NSW,Wollongong,Warrawong,21,18-24,Certificate,Arts,Student,436.72,22709.3,29506.28,2021
+383,NSW,Wollongong,Unanderra,34,25-34,Postgraduate,Health,Part-time,1147.94,59693.08,122427.94,2021
+384,NSW,Wollongong,Wollongong,51,45-54,Certificate,Arts,Part-time,885.17,46028.81,54622.18,2021
+385,NSW,Wollongong,Port Kembla,36,35-44,Bachelor,Health,Full-time,1716.18,89241.57,153406.01,2021
+386,NSW,Wollongong,Dapto,21,18-24,Certificate,Engineering,Full-time,1368.38,71155.78,132875.62,2021
+387,NSW,Wollongong,Unanderra,38,35-44,High School,Arts,Full-time,1032.78,53704.42,93429.89,2021
+388,NSW,Wollongong,Dapto,53,45-54,Bachelor,Health,Student,918.31,47751.89,99124.91,2021
+389,NSW,Wollongong,Dapto,31,25-34,Bachelor,Engineering,Full-time,1900.05,98802.76,159666.26,2021
+390,NSW,Wollongong,Figtree,43,35-44,Bachelor,Science,Unemployed,267.58,13914.37,17200.36,2021
+391,NSW,Wollongong,Warrawong,32,25-34,Diploma,Health,Full-time,1653.9,86002.75,120476.0,2021
+392,NSW,Wollongong,Figtree,31,25-34,Diploma,Health,Full-time,1636.03,85073.57,179995.81,2021
+393,NSW,Wollongong,Wollongong,53,45-54,Certificate,Computer Science,Full-time,1702.21,88514.91,127571.86,2021
+394,NSW,Wollongong,Dapto,50,45-54,Postgraduate,Computer Science,Full-time,2111.14,109779.51,242750.77,2021
+395,NSW,Wollongong,Unanderra,48,45-54,Certificate,Health,Full-time,1545.58,80370.41,192583.51,2021
+396,NSW,Wollongong,Unanderra,59,55-64,Postgraduate,Business,Part-time,1450.36,75418.77,121847.69,2021
+397,NSW,Kiama,Kiama Downs,41,35-44,High School,Arts,Full-time,990.35,51498.31,95775.32,2021
+398,NSW,Wollongong,Warrawong,45,45-54,Certificate,Business,Part-time,879.99,45759.33,92704.15,2021
+399,NSW,Wollongong,Unanderra,33,25-34,High School,Engineering,Part-time,841.96,43781.9,82348.71,2021
+400,NSW,Wollongong,Wollongong,43,35-44,Diploma,Health,Unemployed,276.23,14363.97,20246.66,2021
+401,NSW,Wollongong,Dapto,36,35-44,Certificate,Education,Part-time,801.9,41698.68,84277.1,2021
+402,NSW,Wollongong,Wollongong,42,35-44,High School,Engineering,Full-time,1310.26,68133.44,122083.17,2021
+403,NSW,Wollongong,Corrimal,34,25-34,High School,Business,Full-time,1541.19,80142.08,167104.1,2021
+404,NSW,Wollongong,Fairy Meadow,18,18-24,High School,Computer Science,Student,594.98,30938.78,73578.89,2021
+405,NSW,Wollongong,Wollongong,42,35-44,Bachelor,Health,Full-time,1678.39,87276.21,128603.74,2021
+406,NSW,Wollongong,Port Kembla,41,35-44,Postgraduate,Business,Full-time,2028.98,105507.07,240698.29,2021
+407,NSW,Wollongong,Port Kembla,35,35-44,Diploma,Engineering,Full-time,1684.9,87614.64,190746.43,2021
+408,NSW,Wollongong,Dapto,54,45-54,Certificate,Engineering,Full-time,1698.51,88322.66,132467.94,2021
+409,NSW,Shellharbour,Shellharbour,53,45-54,Certificate,Business,Full-time,1597.02,83044.83,152666.36,2021
+410,NSW,Wollongong,Wollongong,35,35-44,Certificate,Arts,Full-time,1198.06,62299.33,120763.71,2021
+411,NSW,Wollongong,Port Kembla,47,45-54,Bachelor,Engineering,Full-time,1594.39,82908.12,145574.17,2021
+412,NSW,Shellharbour,Shellharbour,25,25-34,Certificate,Business,Full-time,1307.21,67974.96,154283.17,2021
+413,NSW,Wollongong,Port Kembla,70,65+,Diploma,Arts,Unemployed,253.35,13173.94,31188.97,2021
+414,NSW,Wollongong,Wollongong,31,25-34,Bachelor,Science,Full-time,1554.24,80820.4,193604.46,2021
+415,NSW,Wollongong,Fairy Meadow,49,45-54,Certificate,Arts,Part-time,662.66,34458.12,47211.94,2021
+416,NSW,Wollongong,Figtree,43,35-44,Postgraduate,Computer Science,Part-time,1315.55,68408.62,159696.39,2021
+417,NSW,Wollongong,Figtree,29,25-34,Postgraduate,Science,Full-time,1820.07,94643.58,145402.48,2021
+418,NSW,Wollongong,Warrawong,44,35-44,Certificate,Health,Full-time,1431.91,74459.32,171060.63,2021
+419,NSW,Wollongong,Fairy Meadow,50,45-54,Postgraduate,Arts,Full-time,1983.38,103135.76,121431.13,2021
+420,NSW,Wollongong,Figtree,54,45-54,Bachelor,Arts,Unemployed,241.13,12539.01,20275.44,2021
+421,NSW,Shellharbour,Shellharbour,32,25-34,Diploma,Computer Science,Full-time,1780.78,92600.64,216302.77,2021
+422,NSW,Wollongong,Port Kembla,53,45-54,Certificate,Science,Full-time,1403.51,72982.3,168666.22,2021
+423,NSW,Wollongong,Port Kembla,39,35-44,Certificate,Business,Full-time,1572.76,81783.35,107069.57,2021
+424,NSW,Wollongong,Unanderra,64,55-64,Diploma,Science,Unemployed,250.8,13041.66,15525.82,2021
+425,NSW,Wollongong,Corrimal,64,55-64,Certificate,Health,Unemployed,228.87,11901.26,15778.74,2021
+426,NSW,Wollongong,Unanderra,39,35-44,Certificate,Arts,Full-time,1460.08,75924.14,154597.29,2021
+427,NSW,Wollongong,Corrimal,46,45-54,Certificate,Engineering,Full-time,1542.69,80219.96,117989.32,2021
+428,NSW,Wollongong,Wollongong,48,45-54,Bachelor,Science,Part-time,1107.91,57611.4,101762.03,2021
+429,NSW,Wollongong,Dapto,31,25-34,Diploma,Arts,Full-time,1167.17,60693.03,121929.3,2021
+430,NSW,Wollongong,Wollongong,57,55-64,Certificate,Business,Unemployed,277.71,14440.66,17946.14,2021
+431,NSW,Wollongong,Wollongong,23,18-24,Bachelor,Science,Full-time,1698.3,88311.65,167133.17,2021
+432,NSW,Wollongong,Corrimal,34,25-34,Postgraduate,Computer Science,Part-time,1372.22,71355.5,96071.59,2021
+433,NSW,Wollongong,Wollongong,39,35-44,Bachelor,Education,Part-time,1072.53,55771.34,82629.76,2021
+434,NSW,Wollongong,Fairy Meadow,37,35-44,Bachelor,Arts,Full-time,1505.17,78269.04,125311.56,2021
+435,NSW,Wollongong,Warrawong,32,25-34,Bachelor,Engineering,Full-time,1946.87,101237.39,138041.26,2021
+436,NSW,Wollongong,Fairy Meadow,57,55-64,Certificate,Business,Full-time,1730.85,90004.2,177875.3,2021
+437,NSW,Wollongong,Wollongong,29,25-34,Postgraduate,Business,Full-time,1949.0,101347.91,149905.71,2021
+438,NSW,Wollongong,Warrawong,38,35-44,High School,Arts,Full-time,949.85,49392.19,62092.61,2021
+439,NSW,Wollongong,Dapto,18,18-24,Diploma,Health,Student,557.5,28990.1,62995.68,2021
+440,NSW,Wollongong,Dapto,18,18-24,Diploma,Arts,Part-time,627.85,32648.44,40767.91,2021
+441,NSW,Shellharbour,Shellharbour,33,25-34,Postgraduate,Arts,Full-time,1532.83,79707.23,153463.63,2021
+442,NSW,Wollongong,Wollongong,37,35-44,Postgraduate,Science,Part-time,1161.35,60390.05,78974.03,2021
+443,NSW,Wollongong,Warrawong,49,45-54,Postgraduate,Health,Part-time,1246.55,64820.46,95438.91,2021
+444,NSW,Shellharbour,Shellharbour,40,35-44,Diploma,Business,Full-time,1571.05,81694.55,122153.85,2021
+445,NSW,Wollongong,Warrawong,51,45-54,Bachelor,Health,Full-time,1627.44,84627.05,141162.41,2021
+446,NSW,Wollongong,Wollongong,19,18-24,Bachelor,Science,Part-time,879.69,45743.8,58379.98,2021
+447,NSW,Wollongong,Fairy Meadow,26,25-34,Diploma,Business,Full-time,1463.54,76104.11,145450.39,2021
+448,NSW,Wollongong,Wollongong,35,35-44,Bachelor,Education,Full-time,1685.03,87621.54,198197.11,2021
+449,NSW,Wollongong,Dapto,38,35-44,Postgraduate,Science,Full-time,2088.99,108627.48,235909.82,2021
+450,NSW,Wollongong,Dapto,34,25-34,Bachelor,Computer Science,Part-time,1272.27,66158.25,87195.38,2021
+451,NSW,Kiama,Kiama Downs,18,18-24,Certificate,Business,Student,609.52,31695.22,43895.33,2021
+452,NSW,Wollongong,Fairy Meadow,45,45-54,Bachelor,Arts,Part-time,844.87,43933.08,78819.78,2021
+453,NSW,Wollongong,Wollongong,31,25-34,Certificate,Arts,Part-time,762.78,39664.35,47049.26,2021
+454,NSW,Wollongong,Wollongong,48,45-54,Certificate,Business,Student,608.75,31654.89,64284.51,2021
+455,NSW,Wollongong,Fairy Meadow,43,35-44,Bachelor,Computer Science,Full-time,1918.58,99766.01,161180.32,2021
+456,NSW,Wollongong,Figtree,47,45-54,Bachelor,Engineering,Full-time,2189.94,113876.71,258285.46,2021
+457,NSW,Wollongong,Unanderra,33,25-34,Diploma,Engineering,Full-time,1549.86,80592.7,189888.24,2021
+458,NSW,Shellharbour,Shellharbour,26,25-34,Certificate,Business,Full-time,1173.68,61031.1,129714.26,2021
+459,NSW,Wollongong,Unanderra,63,55-64,Bachelor,Health,Full-time,1904.77,99047.88,145153.49,2021
+460,NSW,Wollongong,Port Kembla,26,25-34,Bachelor,Business,Full-time,1922.63,99976.9,158552.02,2021
+461,NSW,Wollongong,Fairy Meadow,19,18-24,Bachelor,Business,Full-time,1642.48,85409.18,152830.51,2021
+462,NSW,Wollongong,Corrimal,43,35-44,Bachelor,Health,Full-time,1664.2,86538.46,111213.22,2021
+463,NSW,Wollongong,Wollongong,54,45-54,Postgraduate,Engineering,Part-time,1430.62,74392.41,168533.56,2021
+464,NSW,Wollongong,Fairy Meadow,49,45-54,Postgraduate,Arts,Part-time,1240.17,64489.1,122531.97,2021
+465,NSW,Wollongong,Corrimal,28,25-34,Bachelor,Science,Full-time,1402.05,72906.76,121988.11,2021
+466,NSW,Wollongong,Dapto,55,55-64,Bachelor,Computer Science,Part-time,1330.18,69169.19,98770.42,2021
+467,NSW,Wollongong,Figtree,42,35-44,Bachelor,Business,Part-time,959.14,49875.04,109764.9,2021
+468,NSW,Shellharbour,Shellharbour,39,35-44,High School,Engineering,Part-time,861.41,44793.4,94229.54,2021
+469,NSW,Wollongong,Wollongong,32,25-34,High School,Business,Part-time,675.11,35105.83,53847.31,2021
+470,NSW,Wollongong,Port Kembla,32,25-34,Certificate,Arts,Full-time,1133.33,58933.26,131597.47,2021
+471,NSW,Wollongong,Figtree,41,35-44,Postgraduate,Business,Part-time,1263.05,65678.83,106865.14,2021
+472,NSW,Wollongong,Fairy Meadow,59,55-64,High School,Engineering,Full-time,1618.47,84160.3,156685.81,2021
+473,NSW,Shellharbour,Shellharbour,26,25-34,Bachelor,Arts,Full-time,1375.57,71529.76,138681.26,2021
+474,NSW,Wollongong,Wollongong,36,35-44,Certificate,Arts,Full-time,1134.27,58982.27,124193.34,2021
+475,NSW,Wollongong,Warrawong,37,35-44,Bachelor,Health,Full-time,1600.67,83234.73,196155.95,2021
+476,NSW,Wollongong,Dapto,44,35-44,Diploma,Computer Science,Full-time,1843.79,95877.27,210118.48,2021
+477,NSW,Wollongong,Wollongong,29,25-34,Certificate,Education,Full-time,1084.07,56371.79,73912.63,2021
+478,NSW,Wollongong,Dapto,30,25-34,Bachelor,Engineering,Full-time,1740.64,90513.29,186438.37,2021
+479,NSW,Wollongong,Figtree,23,18-24,Postgraduate,Engineering,Student,1003.41,52177.53,83435.18,2021
+480,NSW,Wollongong,Wollongong,62,55-64,Diploma,Engineering,Part-time,1143.25,59449.13,78116.58,2021
+481,NSW,Wollongong,Unanderra,30,25-34,Diploma,Education,Full-time,1305.0,67859.79,152391.39,2021
+482,NSW,Wollongong,Fairy Meadow,33,25-34,Postgraduate,Health,Full-time,1937.8,100765.6,118367.05,2021
+483,NSW,Wollongong,Corrimal,26,25-34,Bachelor,Business,Full-time,1711.62,89004.39,179698.98,2021
+484,NSW,Wollongong,Corrimal,31,25-34,Bachelor,Engineering,Full-time,1990.63,103512.9,136787.58,2021
+485,NSW,Shellharbour,Shellharbour,52,45-54,High School,Computer Science,Full-time,1674.07,87051.65,121725.04,2021
+486,NSW,Wollongong,Wollongong,35,35-44,Certificate,Education,Full-time,1434.55,74596.79,89460.73,2021
+487,NSW,Wollongong,Warrawong,44,35-44,Certificate,Computer Science,Full-time,1924.31,100063.91,228505.95,2021
+488,NSW,Shellharbour,Shellharbour,33,25-34,High School,Health,Part-time,654.99,34059.52,43480.83,2021
+489,NSW,Wollongong,Fairy Meadow,41,35-44,Certificate,Business,Full-time,1829.68,95143.52,130192.23,2021
+490,NSW,Wollongong,Wollongong,31,25-34,Diploma,Education,Full-time,1611.86,83816.55,175826.58,2021
+491,NSW,Wollongong,Wollongong,47,45-54,Certificate,Business,Full-time,1400.06,72803.23,140310.67,2021
+492,NSW,Shellharbour,Shellharbour,55,55-64,Certificate,Business,Unemployed,272.09,14148.54,21078.37,2021
+493,NSW,Wollongong,Dapto,49,45-54,Bachelor,Arts,Full-time,1351.39,70272.05,141964.47,2021
+494,NSW,Wollongong,Wollongong,43,35-44,Diploma,Health,Part-time,983.31,51132.32,102161.94,2021
+495,NSW,Wollongong,Wollongong,28,25-34,High School,Education,Part-time,671.8,34933.54,82680.91,2021
+496,NSW,Wollongong,Wollongong,42,35-44,Diploma,Computer Science,Full-time,1843.83,95878.98,147921.84,2021
+497,NSW,Wollongong,Unanderra,28,25-34,Bachelor,Health,Unemployed,227.47,11828.34,23506.52,2021
+498,NSW,Wollongong,Dapto,18,18-24,High School,Education,Full-time,824.04,42850.21,67797.04,2021
+499,NSW,Wollongong,Corrimal,19,18-24,Diploma,Science,Full-time,1466.81,76274.12,149058.59,2021
+500,NSW,Wollongong,Wollongong,50,45-54,Postgraduate,Computer Science,Full-time,2193.28,114050.37,165500.17,2021
+501,NSW,Kiama,Kiama Downs,45,45-54,Bachelor,Business,Full-time,1875.5,97526.04,168122.05,2021
+502,NSW,Wollongong,Port Kembla,18,18-24,Certificate,Computer Science,Part-time,946.59,49222.85,96807.39,2021
+503,NSW,Wollongong,Wollongong,23,18-24,High School,Computer Science,Full-time,1411.16,73380.15,141171.13,2021
+504,NSW,Wollongong,Dapto,28,25-34,Bachelor,Science,Full-time,1536.72,79909.55,97317.37,2021
+505,NSW,Wollongong,Fairy Meadow,22,18-24,Diploma,Health,Student,652.68,33939.58,69402.77,2021
+506,NSW,Wollongong,Wollongong,37,35-44,Certificate,Arts,Unemployed,220,11440,17331.36,2021
+507,NSW,Wollongong,Figtree,35,35-44,Certificate,Engineering,Part-time,929.33,48325.03,99160.5,2021
+508,NSW,Wollongong,Wollongong,31,25-34,Postgraduate,Business,Full-time,1938.38,100795.92,214370.3,2021
+509,NSW,Wollongong,Unanderra,46,45-54,Postgraduate,Arts,Full-time,1850.79,96241.06,203567.32,2021
+510,NSW,Wollongong,Warrawong,20,18-24,High School,Health,Part-time,432.24,22476.29,27212.37,2021
+511,NSW,Shellharbour,Shellharbour,44,35-44,Diploma,Science,Full-time,1418.08,73740.36,138129.92,2021
+512,NSW,Wollongong,Unanderra,45,45-54,Bachelor,Science,Full-time,1794.77,93328.06,152202.04,2021
+513,NSW,Kiama,Kiama Downs,54,45-54,Certificate,Science,Unemployed,224.39,11668.34,20023.53,2021
+514,NSW,Wollongong,Wollongong,21,18-24,Bachelor,Engineering,Student,837.02,43525.21,96882.09,2021
+515,NSW,Wollongong,Unanderra,52,45-54,Certificate,Health,Full-time,1425.06,74103.18,117202.85,2021
+516,NSW,Wollongong,Corrimal,54,45-54,Postgraduate,Business,Full-time,2144.65,111521.94,173190.98,2021
+517,NSW,Wollongong,Wollongong,28,25-34,Bachelor,Health,Full-time,1765.94,91828.83,191448.04,2021
+518,NSW,Shellharbour,Shellharbour,31,25-34,Bachelor,Health,Full-time,1874.74,97486.58,129818.82,2021
+519,NSW,Wollongong,Corrimal,43,35-44,Certificate,Engineering,Full-time,1791.05,93134.41,204823.74,2021
+520,NSW,Wollongong,Corrimal,31,25-34,High School,Arts,Full-time,1040.83,54123.12,120967.56,2021
+521,NSW,Wollongong,Unanderra,50,45-54,Bachelor,Engineering,Part-time,1131.88,58857.76,126457.5,2021
+522,NSW,Wollongong,Fairy Meadow,22,18-24,Certificate,Science,Unemployed,220,11440,17626.95,2021
+523,NSW,Wollongong,Figtree,46,45-54,Bachelor,Arts,Part-time,958.17,49824.66,108990.41,2021
+524,NSW,Shellharbour,Shellharbour,32,25-34,Bachelor,Health,Full-time,1490.67,77514.97,164345.96,2021
+525,NSW,Kiama,Kiama Downs,34,25-34,Bachelor,Computer Science,Full-time,2047.13,106450.76,190792.6,2021
+526,NSW,Wollongong,Dapto,23,18-24,Certificate,Health,Full-time,1282.46,66687.84,104246.66,2021
+527,NSW,Wollongong,Unanderra,40,35-44,Certificate,Computer Science,Unemployed,273.81,14237.95,27329.9,2021
+528,NSW,Wollongong,Corrimal,21,18-24,Certificate,Arts,Part-time,612.12,31830.06,45356.33,2021
+529,NSW,Wollongong,Wollongong,49,45-54,Diploma,Health,Full-time,1724.13,89654.51,127891.94,2021
+530,NSW,Wollongong,Fairy Meadow,31,25-34,Certificate,Arts,Full-time,1181.83,61455.3,147233.91,2021
+531,NSW,Wollongong,Port Kembla,38,35-44,Bachelor,Business,Student,780.35,40578.24,77793.61,2021
+532,NSW,Wollongong,Corrimal,54,45-54,Certificate,Science,Unemployed,229.37,11927.32,19469.5,2021
+533,NSW,Wollongong,Figtree,31,25-34,Bachelor,Business,Part-time,1216.17,63240.64,107948.37,2021
+534,NSW,Wollongong,Wollongong,43,35-44,Diploma,Science,Full-time,1514.19,78737.94,184667.65,2021
+535,NSW,Wollongong,Figtree,41,35-44,Bachelor,Arts,Part-time,926.92,48199.87,80988.41,2021
+536,NSW,Wollongong,Wollongong,18,18-24,Postgraduate,Arts,Student,687.18,35733.54,83069.36,2021
+537,NSW,Wollongong,Unanderra,44,35-44,Certificate,Computer Science,Full-time,1799.46,93572.05,200503.23,2021
+538,NSW,Wollongong,Figtree,29,25-34,Certificate,Business,Part-time,815.83,42423.35,71749.82,2021
+539,NSW,Wollongong,Wollongong,30,25-34,Bachelor,Health,Part-time,956.31,49728.36,93589.28,2021
+540,NSW,Wollongong,Unanderra,61,55-64,High School,Arts,Full-time,1206.26,62725.4,78916.8,2021
+541,NSW,Wollongong,Unanderra,25,25-34,Bachelor,Business,Full-time,1669.92,86836.02,114664.95,2021
+542,NSW,Wollongong,Dapto,41,35-44,Postgraduate,Computer Science,Full-time,2093.91,108883.46,249638.33,2021
+543,NSW,Wollongong,Port Kembla,35,35-44,Postgraduate,Health,Full-time,1809.0,94068.14,122668.99,2021
+544,NSW,Wollongong,Wollongong,24,18-24,Postgraduate,Engineering,Part-time,1218.3,63351.63,144405.79,2021
+545,NSW,Wollongong,Dapto,22,18-24,Diploma,Engineering,Full-time,1617.21,84094.83,184456.59,2021
+546,NSW,Wollongong,Wollongong,45,45-54,Bachelor,Arts,Unemployed,279.92,14555.64,34830.07,2021
+547,NSW,Wollongong,Warrawong,27,25-34,High School,Computer Science,Part-time,775.91,40347.32,70970.45,2021
+548,NSW,Wollongong,Dapto,49,45-54,High School,Health,Student,610.36,31738.58,49106.95,2021
+549,NSW,Wollongong,Warrawong,29,25-34,Bachelor,Health,Full-time,1511.57,78601.54,121472.11,2021
+550,NSW,Wollongong,Warrawong,46,45-54,Certificate,Education,Full-time,1305.74,67898.4,149385.82,2021
+551,NSW,Wollongong,Wollongong,34,25-34,Diploma,Business,Full-time,1330.32,69176.45,127256.29,2021
+552,NSW,Wollongong,Wollongong,18,18-24,Bachelor,Computer Science,Part-time,1049.6,54579.31,80725.16,2021
+553,NSW,Shellharbour,Shellharbour,41,35-44,High School,Health,Full-time,1209.96,62917.91,118119.76,2021
+554,NSW,Wollongong,Dapto,18,18-24,Diploma,Health,Unemployed,220,11440,19907.09,2021
+555,NSW,Wollongong,Port Kembla,31,25-34,Bachelor,Education,Full-time,1591.7,82768.5,143262.05,2021
+556,NSW,Wollongong,Figtree,25,25-34,Bachelor,Arts,Part-time,889.46,46251.71,88689.74,2021
+557,NSW,Wollongong,Wollongong,24,18-24,Certificate,Science,Part-time,761.62,39604.49,93453.51,2021
+558,NSW,Wollongong,Unanderra,25,25-34,Certificate,Health,Full-time,1260.71,65556.68,105663.86,2021
+559,NSW,Wollongong,Wollongong,44,35-44,Diploma,Business,Full-time,1917.37,99703.28,120446.23,2021
+560,NSW,Kiama,Kiama Downs,28,25-34,Bachelor,Arts,Part-time,969.23,50399.8,74548.62,2021
+561,NSW,Wollongong,Figtree,45,45-54,Diploma,Education,Part-time,1028.66,53490.33,96059.47,2021
+562,NSW,Wollongong,Dapto,49,45-54,Certificate,Arts,Full-time,1115.39,58000.41,101653.7,2021
+563,NSW,Wollongong,Corrimal,30,25-34,Certificate,Computer Science,Full-time,1583.24,82328.6,116445.28,2021
+564,NSW,Wollongong,Wollongong,24,18-24,Certificate,Engineering,Part-time,995.26,51753.66,106111.54,2021
+565,NSW,Wollongong,Warrawong,28,25-34,Certificate,Arts,Full-time,996.96,51841.71,62413.81,2021
+566,NSW,Wollongong,Figtree,45,45-54,High School,Health,Full-time,1377.42,71626.09,105492.67,2021
+567,NSW,Wollongong,Wollongong,52,45-54,Bachelor,Computer Science,Part-time,1301.94,67700.74,133856.63,2021
+568,NSW,Wollongong,Fairy Meadow,48,45-54,Postgraduate,Arts,Full-time,1893.24,98448.66,215401.18,2021
+569,NSW,Wollongong,Corrimal,43,35-44,Certificate,Education,Full-time,1117.29,58098.98,119406.97,2021
+570,NSW,Wollongong,Dapto,21,18-24,High School,Business,Full-time,1069.22,55599.51,78002.53,2021
+571,NSW,Shellharbour,Shellharbour,24,18-24,Certificate,Computer Science,Full-time,1521.57,79121.67,151789.81,2021
+572,NSW,Wollongong,Wollongong,39,35-44,High School,Health,Full-time,1066.23,55444.16,105584.72,2021
+573,NSW,Wollongong,Port Kembla,53,45-54,Bachelor,Health,Full-time,1701.02,88453.27,106524.08,2021
+574,NSW,Wollongong,Figtree,39,35-44,Bachelor,Business,Full-time,1989.27,103442.29,214823.0,2021
+575,NSW,Wollongong,Unanderra,35,35-44,High School,Health,Full-time,1067.6,55515.38,123456.02,2021
+576,NSW,Wollongong,Fairy Meadow,45,45-54,Certificate,Education,Part-time,792.36,41202.53,77151.07,2021
+577,NSW,Wollongong,Wollongong,54,45-54,Bachelor,Engineering,Full-time,2067.91,107531.1,144465.16,2021
+578,NSW,Wollongong,Corrimal,36,35-44,Diploma,Business,Full-time,1798.75,93535.2,187141.22,2021
+579,NSW,Wollongong,Unanderra,19,18-24,Diploma,Business,Part-time,929.33,48324.96,70903.45,2021
+580,NSW,Wollongong,Dapto,26,25-34,Bachelor,Arts,Part-time,913.64,47509.33,99045.91,2021
+581,NSW,Wollongong,Warrawong,34,25-34,Certificate,Business,Full-time,1272.29,66159.09,121614.99,2021
+582,NSW,Wollongong,Corrimal,35,35-44,Postgraduate,Computer Science,Full-time,2150.56,111829.23,148918.57,2021
+583,NSW,Shellharbour,Shellharbour,32,25-34,Certificate,Computer Science,Full-time,1614.25,83940.97,136857.99,2021
+584,NSW,Kiama,Kiama Downs,26,25-34,Bachelor,Health,Unemployed,245.99,12791.39,27824.92,2021
+585,NSW,Wollongong,Corrimal,29,25-34,Bachelor,Arts,Full-time,1410.13,73327.02,87406.66,2021
+586,NSW,Wollongong,Figtree,28,25-34,Certificate,Computer Science,Full-time,1562.36,81242.62,93458.18,2021
+587,NSW,Wollongong,Wollongong,57,55-64,Certificate,Business,Full-time,1627.83,84646.96,152125.69,2021
+588,NSW,Wollongong,Unanderra,41,35-44,Certificate,Arts,Student,521.91,27139.34,43019.08,2021
+589,NSW,Kiama,Kiama Downs,34,25-34,Certificate,Science,Full-time,1486.6,77302.95,114128.87,2021
+590,NSW,Wollongong,Dapto,40,35-44,Certificate,Science,Part-time,835.67,43454.65,101939.69,2021
+591,NSW,Shellharbour,Shellharbour,43,35-44,Bachelor,Science,Full-time,1561.23,81184.2,171498.3,2021
+592,NSW,Wollongong,Unanderra,49,45-54,Diploma,Health,Full-time,1582.93,82312.45,106622.22,2021
+593,NSW,Wollongong,Wollongong,18,18-24,Bachelor,Engineering,Part-time,898.55,46724.74,109537.15,2021
+594,NSW,Wollongong,Figtree,59,55-64,Certificate,Computer Science,Full-time,1863.84,96919.81,210930.79,2021
+595,NSW,Wollongong,Wollongong,49,45-54,Certificate,Science,Full-time,1407.95,73213.43,170872.64,2021
+596,NSW,Wollongong,Corrimal,48,45-54,Certificate,Education,Part-time,806.22,41923.23,59047.75,2021
+597,NSW,Wollongong,Fairy Meadow,37,35-44,Certificate,Computer Science,Unemployed,292.58,15214.07,30348.49,2021
+598,NSW,Wollongong,Corrimal,21,18-24,Diploma,Computer Science,Part-time,941.92,48979.84,94327.06,2021
+599,NSW,Wollongong,Warrawong,62,55-64,Postgraduate,Business,Unemployed,341.84,17775.68,40795.34,2021
+600,NSW,Wollongong,Fairy Meadow,39,35-44,High School,Arts,Full-time,1089.93,56676.28,103488.62,2021
+601,NSW,Wollongong,Figtree,22,18-24,High School,Science,Student,490.57,25509.74,44006.55,2021
+602,NSW,Wollongong,Corrimal,45,45-54,Bachelor,Engineering,Full-time,1955.13,101666.55,149920.13,2021
+603,NSW,Wollongong,Figtree,38,35-44,Bachelor,Business,Full-time,1901.05,98854.52,139697.81,2021
+604,NSW,Wollongong,Unanderra,20,18-24,Certificate,Engineering,Full-time,1543.34,80253.92,150064.07,2021
+605,NSW,Wollongong,Fairy Meadow,44,35-44,Certificate,Business,Full-time,1555.89,80906.27,107791.8,2021
+606,NSW,Kiama,Kiama Downs,49,45-54,Certificate,Health,Unemployed,269.66,14022.22,31013.46,2021
+607,NSW,Wollongong,Figtree,33,25-34,Diploma,Health,Full-time,1289.08,67032.32,110469.43,2021
+608,NSW,Wollongong,Corrimal,57,55-64,Diploma,Health,Full-time,1788.05,92978.37,145819.9,2021
+609,NSW,Wollongong,Dapto,18,18-24,Certificate,Computer Science,Full-time,1338.05,69578.36,155452.72,2021
+610,NSW,Kiama,Kiama Downs,41,35-44,Bachelor,Computer Science,Part-time,1356.04,70514.06,112391.4,2021
+611,NSW,Wollongong,Corrimal,18,18-24,Bachelor,Business,Full-time,1596.39,83012.03,161013.47,2021
+612,NSW,Wollongong,Wollongong,47,45-54,Certificate,Education,Full-time,1586.34,82489.44,182394.54,2021
+613,NSW,Wollongong,Wollongong,41,35-44,Certificate,Business,Full-time,1561.5,81198.26,158807.99,2021
+614,NSW,Wollongong,Fairy Meadow,18,18-24,Certificate,Health,Unemployed,220,11440,19076.04,2021
+615,NSW,Wollongong,Wollongong,56,55-64,Bachelor,Science,Part-time,1169.32,60804.6,76010.68,2021
+616,NSW,Wollongong,Wollongong,40,35-44,Postgraduate,Health,Full-time,2050.27,106614.16,175515.23,2021
+617,NSW,Wollongong,Unanderra,45,45-54,Certificate,Education,Part-time,852.98,44355.0,68160.92,2021
+618,NSW,Wollongong,Fairy Meadow,33,25-34,Certificate,Arts,Full-time,1265.54,65808.18,130263.12,2021
+619,NSW,Shellharbour,Shellharbour,30,25-34,Postgraduate,Health,Full-time,2020.51,105066.36,179249.11,2021
+620,NSW,Kiama,Kiama Downs,34,25-34,Bachelor,Health,Full-time,1634.11,84973.73,157624.61,2021
+621,NSW,Wollongong,Figtree,30,25-34,Diploma,Health,Part-time,861.55,44800.56,76265.13,2021
+622,NSW,Wollongong,Dapto,36,35-44,High School,Arts,Part-time,595.13,30946.62,48891.21,2021
+623,NSW,Wollongong,Warrawong,64,55-64,Postgraduate,Business,Full-time,2174.16,113056.39,190844.18,2021
+624,NSW,Wollongong,Fairy Meadow,37,35-44,Diploma,Business,Full-time,1601.34,83269.87,136849.04,2021
+625,NSW,Wollongong,Wollongong,36,35-44,Diploma,Engineering,Full-time,1599.13,83154.84,120528.98,2021
+626,NSW,Wollongong,Unanderra,55,55-64,Bachelor,Engineering,Part-time,1179.37,61327.29,132528.93,2021
+627,NSW,Wollongong,Dapto,41,35-44,Certificate,Education,Full-time,1217.38,63303.8,94333.28,2021
+628,NSW,Wollongong,Corrimal,37,35-44,High School,Health,Full-time,1178.96,61305.86,78339.2,2021
+629,NSW,Wollongong,Fairy Meadow,32,25-34,Certificate,Engineering,Full-time,1328.21,69066.93,108945.56,2021
+630,NSW,Wollongong,Dapto,49,45-54,Diploma,Arts,Full-time,942.79,49025.24,108072.84,2021
+631,NSW,Kiama,Kiama Downs,56,55-64,High School,Health,Full-time,1424.55,74076.58,163111.01,2021
+632,NSW,Wollongong,Port Kembla,39,35-44,Bachelor,Engineering,Part-time,1125.95,58549.34,99750.57,2021
+633,NSW,Wollongong,Unanderra,50,45-54,Bachelor,Health,Unemployed,293.1,15241.21,26535.44,2021
+634,NSW,Wollongong,Corrimal,32,25-34,Bachelor,Computer Science,Unemployed,324.81,16889.89,30421.36,2021
+635,NSW,Wollongong,Fairy Meadow,31,25-34,Postgraduate,Arts,Full-time,1611.93,83820.28,108225.44,2021
+636,NSW,Wollongong,Corrimal,33,25-34,Certificate,Computer Science,Part-time,1039.0,54028.2,62735.51,2021
+637,NSW,Wollongong,Wollongong,39,35-44,Bachelor,Business,Full-time,1666.72,86669.6,116754.61,2021
+638,NSW,Wollongong,Wollongong,18,18-24,Postgraduate,Health,Full-time,1637.85,85168.24,166565.12,2021
+639,NSW,Wollongong,Unanderra,38,35-44,Certificate,Science,Part-time,778.64,40489.16,84860.09,2021
+640,NSW,Wollongong,Port Kembla,29,25-34,Bachelor,Engineering,Full-time,1809.51,94094.7,213908.18,2021
+641,NSW,Wollongong,Warrawong,27,25-34,Bachelor,Computer Science,Full-time,1870.37,97259.48,154115.51,2021
+642,NSW,Wollongong,Unanderra,33,25-34,Postgraduate,Health,Full-time,2134.55,110996.64,149155.27,2021
+643,NSW,Wollongong,Fairy Meadow,36,35-44,High School,Education,Full-time,1177.38,61223.69,84606.11,2021
+644,NSW,Wollongong,Wollongong,49,45-54,Certificate,Education,Full-time,1252.45,65127.48,118772.71,2021
+645,NSW,Wollongong,Dapto,23,18-24,Bachelor,Health,Full-time,1524.79,79289.01,154703.17,2021
+646,NSW,Wollongong,Wollongong,32,25-34,Bachelor,Computer Science,Part-time,1212.43,63046.11,88428.39,2021
+647,NSW,Wollongong,Warrawong,49,45-54,Bachelor,Health,Full-time,1850.77,96240.27,195044.63,2021
+648,NSW,Wollongong,Fairy Meadow,26,25-34,High School,Science,Full-time,1144.92,59535.89,105036.59,2021
+649,NSW,Shellharbour,Shellharbour,55,55-64,High School,Health,Unemployed,226.85,11796.37,19699.24,2021
+650,NSW,Wollongong,Dapto,31,25-34,Certificate,Computer Science,Full-time,1342.03,69785.55,106763.57,2021
+651,NSW,Shellharbour,Shellharbour,42,35-44,Bachelor,Health,Full-time,1733.7,90152.61,162972.48,2021
+652,NSW,Wollongong,Fairy Meadow,31,25-34,Bachelor,Business,Full-time,1659.62,86299.99,168136.57,2021
+653,NSW,Wollongong,Dapto,19,18-24,Bachelor,Computer Science,Full-time,1825.53,94927.61,156815.33,2021
+654,NSW,Wollongong,Dapto,60,55-64,Diploma,Business,Full-time,2101.49,109277.23,261099.23,2021
+655,NSW,Wollongong,Dapto,22,18-24,Certificate,Education,Student,564.38,29347.75,54408.69,2021
+656,NSW,Wollongong,Fairy Meadow,39,35-44,Certificate,Science,Full-time,1087.39,56544.41,93092.63,2021
+657,NSW,Wollongong,Unanderra,53,45-54,Diploma,Science,Full-time,1583.74,82354.34,125624.74,2021
+658,NSW,Wollongong,Fairy Meadow,38,35-44,Bachelor,Education,Full-time,1611.21,83782.8,154334.53,2021
+659,NSW,Wollongong,Figtree,43,35-44,High School,Business,Full-time,1229.77,63948.21,102883.31,2021
+660,NSW,Wollongong,Figtree,39,35-44,High School,Business,Student,649.27,33762.04,69814.24,2021
+661,NSW,Wollongong,Unanderra,38,35-44,Bachelor,Education,Full-time,1524.73,79285.96,181134.29,2021
+662,NSW,Wollongong,Figtree,30,25-34,Bachelor,Computer Science,Full-time,2103.74,109394.52,231219.19,2021
+663,NSW,Wollongong,Dapto,42,35-44,Postgraduate,Arts,Full-time,1608.36,83634.6,164423.45,2021
+664,NSW,Wollongong,Corrimal,57,55-64,Diploma,Business,Full-time,1766.93,91880.46,167673.77,2021
+665,NSW,Wollongong,Wollongong,28,25-34,High School,Education,Full-time,1004.72,52245.49,89184.11,2021
+666,NSW,Wollongong,Figtree,28,25-34,Certificate,Business,Full-time,1343.47,69860.61,87548.01,2021
+667,NSW,Wollongong,Figtree,48,45-54,High School,Health,Part-time,804.72,41845.36,54941.65,2021
+668,NSW,Wollongong,Wollongong,24,18-24,Bachelor,Engineering,Full-time,1739.47,90452.29,187198.68,2021
+669,NSW,Wollongong,Fairy Meadow,55,55-64,Certificate,Science,Full-time,1594.42,82909.9,164964.54,2021
+670,NSW,Wollongong,Warrawong,30,25-34,Bachelor,Computer Science,Full-time,1945.04,101141.93,241179.5,2021
+671,NSW,Wollongong,Corrimal,49,45-54,Certificate,Computer Science,Part-time,1083.13,56322.89,78829.88,2021
+672,NSW,Wollongong,Dapto,38,35-44,High School,Computer Science,Unemployed,220,11440,26408.23,2021
+673,NSW,Shellharbour,Shellharbour,37,35-44,Bachelor,Computer Science,Full-time,1953.95,101605.4,119735.38,2021
+674,NSW,Wollongong,Fairy Meadow,29,25-34,Bachelor,Engineering,Full-time,1800.84,93643.52,193130.82,2021
+675,NSW,Wollongong,Wollongong,36,35-44,Bachelor,Health,Full-time,1706.07,88715.56,120910.4,2021
+676,NSW,Wollongong,Fairy Meadow,41,35-44,High School,Education,Full-time,946.55,49220.6,80515.38,2021
+677,NSW,Wollongong,Fairy Meadow,47,45-54,Postgraduate,Computer Science,Part-time,1364.46,70952.07,139191.21,2021
+678,NSW,Wollongong,Fairy Meadow,18,18-24,High School,Business,Student,571.53,29719.7,53924.93,2021
+679,NSW,Wollongong,Wollongong,23,18-24,Postgraduate,Computer Science,Full-time,2140.46,111303.76,201656.72,2021
+680,NSW,Wollongong,Dapto,31,25-34,Diploma,Business,Full-time,1526.54,79380.14,114724.61,2021
+681,NSW,Kiama,Kiama Downs,18,18-24,Diploma,Arts,Student,505.92,26308.04,57050.91,2021
+682,NSW,Wollongong,Wollongong,27,25-34,Certificate,Science,Part-time,765.13,39786.52,50120.82,2021
+683,NSW,Wollongong,Dapto,53,45-54,Bachelor,Engineering,Full-time,1945.52,101167.0,135658.52,2021
+684,NSW,Kiama,Kiama Downs,46,45-54,Diploma,Engineering,Full-time,1745.38,90759.81,165790.24,2021
+685,NSW,Wollongong,Port Kembla,43,35-44,Bachelor,Health,Full-time,1657.58,86194.31,206401.52,2021
+686,NSW,Kiama,Kiama Downs,54,45-54,Postgraduate,Engineering,Full-time,2535.65,131853.56,307977.2,2021
+687,NSW,Wollongong,Wollongong,26,25-34,Bachelor,Education,Student,793.35,41254.08,68793.25,2021
+688,NSW,Wollongong,Dapto,18,18-24,Bachelor,Science,Full-time,1549.0,80548.24,171075.2,2021
+689,NSW,Wollongong,Wollongong,45,45-54,Bachelor,Engineering,Full-time,2165.6,112611.09,162006.72,2021
+690,NSW,Wollongong,Fairy Meadow,32,25-34,Bachelor,Business,Full-time,1617.43,84106.22,160297.17,2021
+691,NSW,Wollongong,Unanderra,20,18-24,Diploma,Computer Science,Full-time,1790.99,93131.27,110852.94,2021
+692,NSW,Wollongong,Unanderra,46,45-54,Diploma,Arts,Unemployed,220,11440,23992.21,2021
+693,NSW,Wollongong,Wollongong,68,65+,Postgraduate,Business,Full-time,2090.44,108702.82,187178.77,2021
+694,NSW,Wollongong,Fairy Meadow,34,25-34,Bachelor,Business,Full-time,1759.74,91506.55,175178.42,2021
+695,NSW,Wollongong,Unanderra,24,18-24,Postgraduate,Arts,Full-time,1493.58,77666.27,133159.76,2021
+696,NSW,Wollongong,Port Kembla,70,65+,Diploma,Business,Part-time,1149.88,59793.58,110446.29,2021
+697,NSW,Wollongong,Figtree,34,25-34,Certificate,Business,Full-time,1372.08,71348.11,155861.83,2021
+698,NSW,Wollongong,Warrawong,22,18-24,High School,Health,Full-time,1044.42,54309.9,118795.68,2021
+699,NSW,Wollongong,Warrawong,35,35-44,Bachelor,Science,Full-time,1526.05,79354.77,104679.53,2021
+700,NSW,Wollongong,Dapto,29,25-34,Bachelor,Education,Full-time,1522.88,79189.86,136076.22,2021
+701,NSW,Wollongong,Fairy Meadow,27,25-34,Bachelor,Education,Full-time,1287.71,66960.88,86560.75,2021
+702,NSW,Wollongong,Warrawong,27,25-34,Diploma,Arts,Full-time,1237.89,64370.3,150445.77,2021
+703,NSW,Wollongong,Dapto,21,18-24,Bachelor,Health,Student,750.56,39028.9,52205.54,2021
+704,NSW,Shellharbour,Shellharbour,45,45-54,Diploma,Business,Part-time,1122.05,58346.47,99645.43,2021
+705,NSW,Wollongong,Corrimal,41,35-44,Certificate,Health,Full-time,1455.91,75707.52,130467.02,2021
+706,NSW,Shellharbour,Shellharbour,35,35-44,Postgraduate,Engineering,Full-time,2110.52,109747.1,191469.18,2021
+707,NSW,Wollongong,Dapto,51,45-54,Certificate,Health,Full-time,1545.74,80378.36,148453.67,2021
+708,NSW,Wollongong,Port Kembla,43,35-44,Bachelor,Computer Science,Part-time,1256.47,65336.55,129611.09,2021
+709,NSW,Shellharbour,Shellharbour,28,25-34,High School,Business,Full-time,1373.55,71424.82,142143.47,2021
+710,NSW,Wollongong,Corrimal,31,25-34,Bachelor,Computer Science,Full-time,1772.44,92166.66,172693.4,2021
+711,NSW,Shellharbour,Shellharbour,45,45-54,Diploma,Business,Full-time,1694.9,88134.72,148432.51,2021
+712,NSW,Wollongong,Figtree,35,35-44,Bachelor,Engineering,Full-time,1926.19,100161.8,180872.96,2021
+713,NSW,Wollongong,Corrimal,32,25-34,Bachelor,Health,Unemployed,259.94,13516.89,23716.44,2021
+714,NSW,Wollongong,Corrimal,69,65+,Certificate,Health,Full-time,1438.18,74785.34,135117.6,2021
+715,NSW,Kiama,Kiama Downs,33,25-34,Bachelor,Business,Full-time,1791.26,93145.5,164460.54,2021
+716,NSW,Wollongong,Wollongong,22,18-24,Postgraduate,Computer Science,Full-time,2012.42,104646.09,202158.03,2021
+717,NSW,Wollongong,Wollongong,49,45-54,Postgraduate,Business,Full-time,1974.42,102669.83,189992.51,2021
+718,NSW,Wollongong,Corrimal,45,45-54,Certificate,Arts,Full-time,1199.7,62384.63,111254.39,2021
+719,NSW,Wollongong,Dapto,55,55-64,Certificate,Education,Full-time,1411.03,73373.72,87050.34,2021
+720,NSW,Wollongong,Wollongong,31,25-34,Bachelor,Science,Part-time,1071.57,55721.39,109050.39,2021
+721,NSW,Wollongong,Warrawong,19,18-24,Diploma,Business,Student,528.07,27459.85,45787.68,2021
+722,NSW,Wollongong,Unanderra,42,35-44,Bachelor,Engineering,Full-time,1814.91,94375.37,133100.23,2021
+723,NSW,Wollongong,Corrimal,44,35-44,Certificate,Science,Full-time,1150.95,59849.45,71158.99,2021
+724,NSW,Kiama,Kiama Downs,20,18-24,Diploma,Business,Part-time,793.19,41245.97,92009.11,2021
+725,NSW,Wollongong,Unanderra,34,25-34,High School,Business,Full-time,1054.81,54850.05,79370.92,2021
+726,NSW,Wollongong,Warrawong,44,35-44,Certificate,Computer Science,Part-time,1010.28,52534.59,111490.9,2021
+727,NSW,Shellharbour,Shellharbour,34,25-34,Diploma,Health,Full-time,1504.33,78225.16,180273.47,2021
+728,NSW,Wollongong,Unanderra,18,18-24,High School,Arts,Student,306.14,15919.44,36973.37,2021
+729,NSW,Wollongong,Corrimal,49,45-54,Diploma,Education,Full-time,1677.71,87240.81,100775.11,2021
+730,NSW,Shellharbour,Shellharbour,30,25-34,High School,Business,Full-time,985.26,51233.42,92257.15,2021
+731,NSW,Wollongong,Corrimal,30,25-34,Diploma,Science,Full-time,1559.55,81096.62,112779.61,2021
+732,NSW,Wollongong,Fairy Meadow,31,25-34,Certificate,Engineering,Full-time,1625.42,84521.78,98811.95,2021
+733,NSW,Wollongong,Corrimal,28,25-34,Diploma,Business,Full-time,1483.8,77157.46,156663.75,2021
+734,NSW,Wollongong,Fairy Meadow,37,35-44,Bachelor,Engineering,Full-time,1938.11,100781.82,132285.46,2021
+735,NSW,Wollongong,Warrawong,34,25-34,High School,Business,Full-time,1069.32,55604.8,105379.53,2021
+736,NSW,Wollongong,Figtree,46,45-54,Bachelor,Engineering,Part-time,1118.21,58146.92,118685.04,2021
+737,NSW,Wollongong,Corrimal,18,18-24,Bachelor,Business,Full-time,1513.4,78697.03,170462.79,2021
+738,NSW,Shellharbour,Shellharbour,24,18-24,Bachelor,Education,Full-time,1511.2,78582.56,113128.85,2021
+739,NSW,Wollongong,Fairy Meadow,47,45-54,Postgraduate,Business,Full-time,1989.64,103461.44,205006.34,2021
+740,NSW,Wollongong,Port Kembla,46,45-54,High School,Health,Full-time,1124.19,58457.87,100930.56,2021
+741,NSW,Wollongong,Wollongong,38,35-44,High School,Computer Science,Part-time,808.23,42028.17,90190.24,2021
+742,NSW,Wollongong,Dapto,24,18-24,Bachelor,Business,Full-time,1428.28,74270.4,143051.73,2021
+743,NSW,Wollongong,Figtree,48,45-54,Certificate,Arts,Full-time,1206.71,62749.18,133680.37,2021
+744,NSW,Wollongong,Warrawong,40,35-44,Certificate,Education,Full-time,1102.62,57336.48,132652.49,2021
+745,NSW,Wollongong,Figtree,20,18-24,Diploma,Health,Student,626.62,32584.15,44647.38,2021
+746,NSW,Kiama,Kiama Downs,42,35-44,Bachelor,Arts,Full-time,1546.39,80412.19,142158.22,2021
+747,NSW,Wollongong,Corrimal,55,55-64,Postgraduate,Science,Full-time,2198.13,114302.9,131474.67,2021
+748,NSW,Wollongong,Wollongong,45,45-54,Diploma,Health,Full-time,1748.08,90900.18,181972.71,2021
+749,NSW,Wollongong,Dapto,18,18-24,Certificate,Science,Part-time,624.72,32485.57,77258.01,2021
+750,NSW,Wollongong,Dapto,38,35-44,Postgraduate,Business,Full-time,1994.15,103695.92,157382.5,2021
+751,NSW,Wollongong,Dapto,33,25-34,Bachelor,Arts,Full-time,1369.01,71188.6,158505.68,2021
+752,NSW,Shellharbour,Shellharbour,38,35-44,Diploma,Business,Full-time,1761.98,91623.07,149066.73,2021
+753,NSW,Wollongong,Figtree,29,25-34,Certificate,Business,Student,557.49,28989.7,63775.98,2021
+754,NSW,Wollongong,Wollongong,54,45-54,High School,Computer Science,Full-time,1607.14,83571.47,171461.42,2021
+755,NSW,Wollongong,Warrawong,18,18-24,High School,Education,Part-time,602.84,31347.55,53918.9,2021
+756,NSW,Wollongong,Port Kembla,26,25-34,Certificate,Health,Full-time,1175.9,61146.65,104717.14,2021
+757,NSW,Wollongong,Dapto,43,35-44,Bachelor,Arts,Full-time,1621.34,84309.69,149831.9,2021
+758,NSW,Wollongong,Dapto,26,25-34,Postgraduate,Health,Part-time,1116.11,58037.74,74953.16,2021
+759,NSW,Wollongong,Warrawong,34,25-34,Bachelor,Science,Unemployed,242.1,12589.44,26734.77,2021
+760,NSW,Wollongong,Warrawong,59,55-64,High School,Health,Part-time,879.77,45748.1,107531.53,2021
+761,NSW,Wollongong,Wollongong,22,18-24,Certificate,Computer Science,Part-time,856.94,44560.73,94609.51,2021
+762,NSW,Wollongong,Warrawong,23,18-24,Bachelor,Business,Unemployed,249.64,12981.4,27881.19,2021
+763,NSW,Wollongong,Fairy Meadow,63,55-64,Bachelor,Education,Full-time,1884.8,98009.64,120235.51,2021
+764,NSW,Wollongong,Warrawong,38,35-44,Postgraduate,Arts,Full-time,1700.13,88406.61,133363.1,2021
+765,NSW,Wollongong,Wollongong,18,18-24,Certificate,Computer Science,Full-time,1497.76,77883.62,173082.56,2021
+766,NSW,Wollongong,Wollongong,42,35-44,Bachelor,Computer Science,Full-time,2099.94,109197.05,235843.88,2021
+767,NSW,Wollongong,Fairy Meadow,32,25-34,Bachelor,Arts,Full-time,1290.33,67097.24,84240.71,2021
+768,NSW,Wollongong,Wollongong,43,35-44,Diploma,Science,Part-time,950.46,49423.92,71537.88,2021
+769,NSW,Wollongong,Warrawong,31,25-34,Bachelor,Engineering,Full-time,1705.18,88669.24,185704.87,2021
+770,NSW,Wollongong,Wollongong,42,35-44,Certificate,Arts,Part-time,807.35,41982.29,76225.19,2021
+771,NSW,Wollongong,Dapto,33,25-34,Certificate,Arts,Full-time,920.12,47846.16,110478.13,2021
+772,NSW,Wollongong,Warrawong,23,18-24,Bachelor,Computer Science,Student,683.92,35564.05,69235.38,2021
+773,NSW,Kiama,Kiama Downs,18,18-24,Bachelor,Engineering,Full-time,1842.55,95812.68,121954.79,2021
+774,NSW,Wollongong,Corrimal,20,18-24,Bachelor,Education,Part-time,982.45,51087.38,71198.29,2021
+775,NSW,Wollongong,Dapto,34,25-34,Bachelor,Education,Part-time,914.3,47543.62,55386.03,2021
+776,NSW,Wollongong,Wollongong,47,45-54,Certificate,Engineering,Full-time,1746.22,90803.34,107113.94,2021
+777,NSW,Wollongong,Wollongong,53,45-54,Bachelor,Science,Full-time,1764.88,91773.89,186768.49,2021
+778,NSW,Wollongong,Wollongong,40,35-44,Bachelor,Science,Full-time,1664.33,86545.24,204156.5,2021
+779,NSW,Shellharbour,Shellharbour,33,25-34,Diploma,Science,Full-time,1349.57,70177.64,161645.03,2021
+780,NSW,Wollongong,Fairy Meadow,18,18-24,Bachelor,Engineering,Full-time,1835.89,95466.42,118616.67,2021
+781,NSW,Wollongong,Port Kembla,29,25-34,High School,Science,Full-time,1082.49,56289.26,95732.18,2021
+782,NSW,Wollongong,Warrawong,51,45-54,Certificate,Health,Full-time,1376.53,71579.77,151096.61,2021
+783,NSW,Wollongong,Fairy Meadow,20,18-24,Bachelor,Computer Science,Full-time,1631.36,84830.66,158139.69,2021
+784,NSW,Wollongong,Fairy Meadow,18,18-24,High School,Education,Student,443.81,23078.12,45712.16,2021
+785,NSW,Wollongong,Fairy Meadow,28,25-34,Bachelor,Business,Student,647.35,33662.27,59358.34,2021
+786,NSW,Wollongong,Warrawong,48,45-54,Bachelor,Health,Full-time,1577.34,82021.91,192152.26,2021
+787,NSW,Wollongong,Port Kembla,21,18-24,Bachelor,Engineering,Student,776.46,40375.85,66651.19,2021
+788,NSW,Wollongong,Corrimal,42,35-44,Diploma,Science,Full-time,1508.61,78447.96,135287.37,2021
+789,NSW,Wollongong,Unanderra,32,25-34,High School,Business,Full-time,1077.09,56008.75,113129.44,2021
+790,NSW,Shellharbour,Shellharbour,29,25-34,High School,Education,Part-time,556.24,28924.53,38322.94,2021
+791,NSW,Wollongong,Wollongong,33,25-34,Diploma,Computer Science,Full-time,1633.01,84916.48,130318.23,2021
+792,NSW,Wollongong,Figtree,43,35-44,Postgraduate,Computer Science,Full-time,2182.86,113508.85,242309.98,2021
+793,NSW,Wollongong,Wollongong,53,45-54,Bachelor,Business,Full-time,2073.21,107806.85,241791.28,2021
+794,NSW,Wollongong,Wollongong,18,18-24,High School,Engineering,Student,474.96,24697.9,42950.25,2021
+795,NSW,Shellharbour,Shellharbour,54,45-54,High School,Engineering,Full-time,1527.95,79453.2,121894.85,2021
+796,NSW,Wollongong,Port Kembla,29,25-34,Bachelor,Arts,Full-time,1374.96,71497.8,126653.3,2021
+797,NSW,Wollongong,Port Kembla,40,35-44,Diploma,Arts,Unemployed,237.94,12372.68,24720.57,2021
+798,NSW,Wollongong,Dapto,52,45-54,High School,Arts,Part-time,606.51,31538.55,66397.62,2021
+799,NSW,Wollongong,Figtree,33,25-34,Certificate,Business,Full-time,1443.3,75051.65,138227.11,2021
+800,NSW,Wollongong,Warrawong,40,35-44,High School,Arts,Full-time,858.43,44638.17,94725.63,2021
+801,NSW,Wollongong,Wollongong,35,35-44,Certificate,Computer Science,Full-time,1660.11,86325.61,194978.81,2021
+802,NSW,Wollongong,Dapto,44,35-44,Bachelor,Engineering,Full-time,1711.77,89012.26,160565.53,2021
+803,NSW,Wollongong,Dapto,52,45-54,High School,Engineering,Full-time,1364.5,70953.97,165881.33,2021
+804,NSW,Wollongong,Corrimal,39,35-44,High School,Engineering,Full-time,1236.36,64290.69,116542.88,2021
+805,NSW,Wollongong,Wollongong,23,18-24,Bachelor,Engineering,Part-time,1200.26,62413.71,123214.59,2021
+806,NSW,Wollongong,Fairy Meadow,44,35-44,Bachelor,Science,Full-time,1935.92,100667.66,137955.45,2021
+807,NSW,Wollongong,Corrimal,53,45-54,Certificate,Business,Full-time,1612.21,83834.76,180784.81,2021
+808,NSW,Wollongong,Unanderra,55,55-64,Postgraduate,Computer Science,Part-time,1507.83,78407.06,137708.42,2021
+809,NSW,Wollongong,Wollongong,52,45-54,Bachelor,Engineering,Full-time,1924.49,100073.47,199753.21,2021
+810,NSW,Wollongong,Dapto,38,35-44,High School,Education,Part-time,574.21,29858.8,48353.8,2021
+811,NSW,Wollongong,Fairy Meadow,23,18-24,Postgraduate,Computer Science,Student,967.97,50334.27,86511.45,2021
+812,NSW,Wollongong,Dapto,49,45-54,Bachelor,Science,Full-time,1874.7,97484.43,127608.56,2021
+813,NSW,Wollongong,Corrimal,43,35-44,Bachelor,Business,Full-time,1829.8,95149.64,150286.0,2021
+814,NSW,Shellharbour,Shellharbour,20,18-24,Diploma,Health,Full-time,1240.59,64510.63,152417.32,2021
+815,NSW,Shellharbour,Shellharbour,57,55-64,Diploma,Science,Full-time,1774.35,92266.29,202638.58,2021
+816,NSW,Wollongong,Fairy Meadow,34,25-34,Certificate,Business,Full-time,1215.65,63213.55,143164.68,2021
+817,NSW,Wollongong,Figtree,46,45-54,High School,Science,Full-time,1319.18,68597.1,119243.43,2021
+818,NSW,Wollongong,Unanderra,51,45-54,Diploma,Arts,Part-time,873.56,45425.13,77929.15,2021
+819,NSW,Wollongong,Fairy Meadow,35,35-44,Bachelor,Science,Full-time,1647.18,85653.52,130170.92,2021
+820,NSW,Wollongong,Corrimal,48,45-54,Certificate,Education,Part-time,899.02,46749.3,97430.6,2021
+821,NSW,Wollongong,Wollongong,18,18-24,Bachelor,Business,Student,750.94,39048.81,62986.72,2021
+822,NSW,Wollongong,Warrawong,21,18-24,High School,Science,Part-time,453.2,23566.49,28065.16,2021
+823,NSW,Wollongong,Warrawong,33,25-34,Bachelor,Arts,Part-time,1022.24,53156.7,66509.6,2021
+824,NSW,Shellharbour,Shellharbour,36,35-44,Postgraduate,Education,Part-time,1123.98,58446.88,75320.98,2021
+825,NSW,Wollongong,Dapto,28,25-34,Certificate,Health,Full-time,1183.09,61520.73,125297.51,2021
+826,NSW,Wollongong,Fairy Meadow,45,45-54,High School,Health,Unemployed,220,11440,21451.71,2021
+827,NSW,Kiama,Kiama Downs,41,35-44,Certificate,Business,Full-time,1675.09,87104.62,174233.94,2021
+828,NSW,Wollongong,Fairy Meadow,47,45-54,Diploma,Health,Full-time,1674.82,87090.54,177427.96,2021
+829,NSW,Wollongong,Corrimal,27,25-34,Bachelor,Arts,Unemployed,220,11440,24721.78,2021
+830,NSW,Shellharbour,Shellharbour,60,55-64,Diploma,Computer Science,Part-time,1299.79,67589.33,102091.38,2021
+831,NSW,Kiama,Kiama Downs,44,35-44,Bachelor,Business,Part-time,1178.73,61293.75,110381.44,2021
+832,NSW,Wollongong,Corrimal,28,25-34,Bachelor,Computer Science,Full-time,2201.55,114480.78,195169.71,2021
+833,NSW,Wollongong,Corrimal,35,35-44,Postgraduate,Engineering,Unemployed,345.73,17977.93,35161.95,2021
+834,NSW,Wollongong,Dapto,27,25-34,Diploma,Health,Part-time,958.75,49855.24,109800.42,2021
+835,NSW,Wollongong,Warrawong,34,25-34,Bachelor,Computer Science,Full-time,1955.19,101669.84,178461.47,2021
+836,NSW,Kiama,Kiama Downs,37,35-44,Certificate,Business,Full-time,1409.92,73316.0,169005.45,2021
+837,NSW,Wollongong,Unanderra,29,25-34,Bachelor,Education,Part-time,1134.59,58998.65,79167.7,2021
+838,NSW,Wollongong,Fairy Meadow,47,45-54,High School,Engineering,Full-time,1458.77,75856.24,140569.88,2021
+839,NSW,Wollongong,Wollongong,32,25-34,Diploma,Health,Full-time,1612.56,83853.01,128039.33,2021
+840,NSW,Shellharbour,Shellharbour,25,25-34,Certificate,Business,Full-time,1388.67,72210.86,83430.1,2021
+841,NSW,Wollongong,Unanderra,47,45-54,Bachelor,Business,Full-time,1805.56,93889.18,218762.92,2021
+842,NSW,Kiama,Kiama Downs,30,25-34,Bachelor,Science,Full-time,1588.75,82615.14,166174.88,2021
+843,NSW,Wollongong,Unanderra,42,35-44,Diploma,Business,Full-time,1558.41,81037.09,178370.42,2021
+844,NSW,Wollongong,Warrawong,40,35-44,Bachelor,Health,Full-time,1701.16,88460.5,205191.34,2021
+845,NSW,Wollongong,Fairy Meadow,51,45-54,Diploma,Education,Full-time,1589.07,82631.62,147888.65,2021
+846,NSW,Wollongong,Wollongong,30,25-34,Postgraduate,Science,Full-time,2032.97,105714.67,141121.95,2021
+847,NSW,Shellharbour,Shellharbour,29,25-34,Certificate,Business,Unemployed,228.75,11894.96,26678.94,2021
+848,NSW,Wollongong,Wollongong,35,35-44,Postgraduate,Arts,Full-time,1595.19,82950.05,178930.8,2021
+849,NSW,Kiama,Kiama Downs,18,18-24,High School,Health,Full-time,1128.68,58691.52,82739.19,2021
+850,NSW,Wollongong,Warrawong,60,55-64,High School,Science,Part-time,616.46,32055.94,40408.45,2021
+851,NSW,Wollongong,Dapto,47,45-54,Diploma,Education,Part-time,879.41,45729.19,60415.53,2021
+852,NSW,Wollongong,Wollongong,25,25-34,High School,Arts,Part-time,574.82,29890.59,45729.4,2021
+853,NSW,Wollongong,Figtree,34,25-34,High School,Engineering,Unemployed,220,11440,25085.68,2021
+854,NSW,Wollongong,Warrawong,22,18-24,Certificate,Health,Student,440.27,22893.91,33332.11,2021
+855,NSW,Wollongong,Wollongong,30,25-34,High School,Arts,Full-time,1249.36,64966.48,120640.7,2021
+856,NSW,Shellharbour,Shellharbour,27,25-34,Bachelor,Computer Science,Full-time,1783.73,92753.79,173364.21,2021
+857,NSW,Shellharbour,Shellharbour,39,35-44,Certificate,Arts,Full-time,1170.58,60870.01,82426.28,2021
+858,NSW,Wollongong,Fairy Meadow,18,18-24,Certificate,Engineering,Part-time,941.9,48978.85,113650.35,2021
+859,NSW,Wollongong,Figtree,37,35-44,High School,Arts,Full-time,831.05,43214.85,96825.2,2021
+860,NSW,Wollongong,Port Kembla,32,25-34,Bachelor,Education,Full-time,1443.79,75077.2,140774.13,2021
+861,NSW,Wollongong,Port Kembla,51,45-54,Diploma,Health,Full-time,1639.74,85266.42,195130.91,2021
+862,NSW,Wollongong,Wollongong,41,35-44,Certificate,Science,Full-time,1463.03,76077.61,166554.46,2021
+863,NSW,Wollongong,Figtree,22,18-24,Bachelor,Computer Science,Part-time,1126.28,58566.48,72944.57,2021
+864,NSW,Wollongong,Port Kembla,49,45-54,Certificate,Business,Part-time,893.74,46474.72,105133.16,2021
+865,NSW,Wollongong,Figtree,37,35-44,Bachelor,Computer Science,Part-time,1161.01,60372.6,86208.89,2021
+866,NSW,Shellharbour,Shellharbour,42,35-44,High School,Computer Science,Full-time,1534.09,79772.43,160623.59,2021
+867,NSW,Wollongong,Port Kembla,55,55-64,Bachelor,Computer Science,Full-time,2211.21,114983.06,246215.4,2021
+868,NSW,Wollongong,Figtree,42,35-44,Certificate,Computer Science,Full-time,1718.97,89386.43,187102.58,2021
+869,NSW,Wollongong,Port Kembla,44,35-44,Postgraduate,Computer Science,Full-time,2235.84,116263.78,146896.28,2021
+870,NSW,Shellharbour,Shellharbour,64,55-64,Certificate,Engineering,Full-time,1640.46,85304.09,175785.5,2021
+871,NSW,Wollongong,Fairy Meadow,32,25-34,Bachelor,Computer Science,Full-time,1923.58,100026.33,138980.03,2021
+872,NSW,Wollongong,Fairy Meadow,49,45-54,Postgraduate,Computer Science,Full-time,2273.71,118233.13,210483.82,2021
+873,NSW,Wollongong,Unanderra,26,25-34,Diploma,Science,Full-time,1477.12,76810.26,122399.29,2021
+874,NSW,Wollongong,Dapto,38,35-44,High School,Science,Full-time,1165.07,60583.57,78025.29,2021
+875,NSW,Wollongong,Wollongong,38,35-44,Diploma,Computer Science,Full-time,1649.12,85754.3,111022.09,2021
+876,NSW,Wollongong,Fairy Meadow,28,25-34,Postgraduate,Business,Full-time,1884.79,98009.27,148311.22,2021
+877,NSW,Shellharbour,Shellharbour,38,35-44,Bachelor,Business,Full-time,1798.25,93509.2,128493.02,2021
+878,NSW,Kiama,Kiama Downs,31,25-34,Diploma,Education,Full-time,1400.97,72850.3,96833.3,2021
+879,NSW,Wollongong,Dapto,32,25-34,Postgraduate,Science,Full-time,1807.05,93966.74,222608.08,2021
+880,NSW,Wollongong,Dapto,18,18-24,High School,Arts,Student,220.44,11462.69,17172.81,2021
+881,NSW,Wollongong,Unanderra,28,25-34,Bachelor,Health,Full-time,1558.83,81059.17,141430.65,2021
+882,NSW,Wollongong,Corrimal,25,25-34,Certificate,Arts,Full-time,1092.05,56786.62,83099.4,2021
+883,NSW,Wollongong,Warrawong,32,25-34,High School,Computer Science,Full-time,1280.42,66581.66,133005.81,2021
+884,NSW,Kiama,Kiama Downs,23,18-24,Certificate,Health,Full-time,1397.67,72678.95,90532.29,2021
+885,NSW,Wollongong,Unanderra,39,35-44,Certificate,Education,Full-time,1063.4,55296.94,81678.09,2021
+886,NSW,Wollongong,Dapto,46,45-54,Postgraduate,Computer Science,Full-time,2166.5,112658.23,258401.24,2021
+887,NSW,Wollongong,Dapto,32,25-34,Diploma,Computer Science,Full-time,1824.15,94855.63,211096.54,2021
+888,NSW,Wollongong,Dapto,33,25-34,Certificate,Education,Full-time,1071.73,55729.89,71709.18,2021
+889,NSW,Wollongong,Corrimal,27,25-34,Bachelor,Business,Student,678.54,35284.12,62924.15,2021
+890,NSW,Wollongong,Dapto,18,18-24,Diploma,Business,Unemployed,220.26,11453.67,17760.1,2021
+891,NSW,Wollongong,Wollongong,58,55-64,Certificate,Arts,Full-time,1404.92,73056.08,165412.02,2021
+892,NSW,Wollongong,Dapto,46,45-54,Certificate,Business,Full-time,1531.41,79633.1,116225.9,2021
+893,NSW,Wollongong,Corrimal,18,18-24,High School,Business,Part-time,549.47,28572.56,33562.47,2021
+894,NSW,Wollongong,Dapto,18,18-24,Diploma,Science,Full-time,1329.22,69119.29,139617.38,2021
+895,NSW,Wollongong,Figtree,48,45-54,Diploma,Health,Part-time,1004.75,52246.83,66618.41,2021
+896,NSW,Wollongong,Corrimal,29,25-34,Bachelor,Engineering,Full-time,1926.66,100186.24,160715.55,2021
+897,NSW,Wollongong,Warrawong,18,18-24,Bachelor,Arts,Part-time,762.88,39669.9,59869.59,2021
+898,NSW,Wollongong,Wollongong,49,45-54,Certificate,Arts,Full-time,1257.12,65370.03,144156.18,2021
+899,NSW,Wollongong,Wollongong,34,25-34,Bachelor,Business,Full-time,1793.28,93250.65,199982.04,2021
+900,NSW,Wollongong,Corrimal,30,25-34,Diploma,Health,Full-time,1669.29,86803.0,143474.62,2021
+901,NSW,Wollongong,Corrimal,18,18-24,High School,Computer Science,Student,591.76,30771.48,68570.78,2021
+902,NSW,Wollongong,Figtree,44,35-44,Bachelor,Business,Unemployed,339.0,17628.03,32010.72,2021
+903,NSW,Wollongong,Corrimal,38,35-44,Bachelor,Health,Full-time,1588.95,82625.21,132641.84,2021
+904,NSW,Wollongong,Wollongong,47,45-54,Certificate,Business,Full-time,1689.94,87877.07,192254.64,2021
+905,NSW,Wollongong,Wollongong,40,35-44,Bachelor,Health,Full-time,1882.52,97891.18,186144.02,2021
+906,NSW,Wollongong,Dapto,42,35-44,Certificate,Arts,Full-time,1183.27,61530.15,113817.31,2021
+907,NSW,Wollongong,Warrawong,35,35-44,Certificate,Computer Science,Full-time,1547.72,80481.42,173391.01,2021
+908,NSW,Wollongong,Corrimal,47,45-54,Postgraduate,Business,Full-time,2311.85,120216.36,267418.89,2021
+909,NSW,Wollongong,Wollongong,18,18-24,Bachelor,Business,Part-time,909.74,47306.4,93278.2,2021
+910,NSW,Wollongong,Wollongong,55,55-64,Certificate,Computer Science,Part-time,1098.43,57118.51,132296.14,2021
+911,NSW,Wollongong,Figtree,50,45-54,Postgraduate,Engineering,Part-time,1240.61,64511.67,93386.85,2021
+912,NSW,Wollongong,Wollongong,40,35-44,Bachelor,Business,Part-time,1059.26,55081.37,79588.31,2021
+913,NSW,Wollongong,Warrawong,41,35-44,Postgraduate,Business,Full-time,2051.63,106685.0,201298.73,2021
+914,NSW,Wollongong,Warrawong,18,18-24,Certificate,Business,Student,631.44,32834.81,77297.87,2021
+915,NSW,Shellharbour,Shellharbour,47,45-54,Bachelor,Arts,Full-time,1493.04,77637.98,183109.69,2021
+916,NSW,Wollongong,Corrimal,46,45-54,Postgraduate,Education,Part-time,1115.76,58019.26,84104.42,2021
+917,NSW,Wollongong,Figtree,25,25-34,Diploma,Arts,Full-time,1450.96,75449.91,168531.79,2021
+918,NSW,Shellharbour,Shellharbour,18,18-24,Certificate,Science,Full-time,1320.72,68677.4,86726.71,2021
+919,NSW,Wollongong,Port Kembla,37,35-44,Postgraduate,Science,Full-time,1974.14,102655.06,230905.52,2021
+920,NSW,Wollongong,Unanderra,34,25-34,Postgraduate,Arts,Unemployed,269.2,13998.38,24341.29,2021
+921,NSW,Wollongong,Dapto,47,45-54,Postgraduate,Arts,Part-time,996.14,51799.29,104795.29,2021
+922,NSW,Wollongong,Figtree,27,25-34,Bachelor,Education,Full-time,1652.68,85939.19,101768.21,2021
+923,NSW,Wollongong,Wollongong,26,25-34,Bachelor,Computer Science,Full-time,1776.52,92378.79,178787.17,2021
+924,NSW,Wollongong,Dapto,43,35-44,Diploma,Science,Part-time,949.06,49351.2,103832.63,2021
+925,NSW,Shellharbour,Shellharbour,28,25-34,Diploma,Health,Part-time,772.05,40146.68,59250.48,2021
+926,NSW,Wollongong,Corrimal,46,45-54,Certificate,Business,Full-time,1312.41,68245.24,153243.84,2021
+927,NSW,Shellharbour,Shellharbour,43,35-44,Postgraduate,Science,Full-time,1909.15,99275.69,191928.12,2021
+928,NSW,Shellharbour,Shellharbour,44,35-44,Bachelor,Computer Science,Full-time,2022.09,105148.61,177294.14,2021
+929,NSW,Wollongong,Fairy Meadow,46,45-54,Postgraduate,Computer Science,Part-time,1484.29,77183.06,130744.13,2021
+930,NSW,Shellharbour,Shellharbour,19,18-24,High School,Education,Full-time,941.5,48957.87,109049.78,2021
+931,NSW,Wollongong,Port Kembla,33,25-34,Certificate,Arts,Full-time,1197.14,62251.06,149029.62,2021
+932,NSW,Wollongong,Fairy Meadow,31,25-34,Diploma,Engineering,Full-time,1545.92,80388.09,118753.25,2021
+933,NSW,Wollongong,Corrimal,46,45-54,Bachelor,Business,Full-time,1769.6,92019.37,121144.07,2021
+934,NSW,Wollongong,Dapto,30,25-34,Bachelor,Education,Part-time,829.39,43128.4,63410.91,2021
+935,NSW,Wollongong,Wollongong,47,45-54,Certificate,Science,Unemployed,237.75,12363.17,28733.88,2021
+936,NSW,Kiama,Kiama Downs,20,18-24,High School,Engineering,Student,487.64,25357.37,38749.47,2021
+937,NSW,Wollongong,Dapto,18,18-24,Diploma,Health,Full-time,1549.35,80566.26,143382.44,2021
+938,NSW,Shellharbour,Shellharbour,41,35-44,Certificate,Health,Full-time,1363.69,70912.08,91905.78,2021
+939,NSW,Wollongong,Wollongong,53,45-54,Bachelor,Education,Unemployed,312.96,16274.11,24470.68,2021
+940,NSW,Shellharbour,Shellharbour,21,18-24,Certificate,Business,Student,513.28,26690.4,41221.41,2021
+941,NSW,Kiama,Kiama Downs,37,35-44,Bachelor,Health,Part-time,1031.39,53632.09,65244.92,2021
+942,NSW,Wollongong,Wollongong,37,35-44,Certificate,Education,Full-time,1339.17,69636.96,166711.03,2021
+943,NSW,Shellharbour,Shellharbour,47,45-54,Bachelor,Business,Full-time,1865.57,97009.38,214128.61,2021
+944,NSW,Shellharbour,Shellharbour,40,35-44,Postgraduate,Computer Science,Full-time,2296.29,119407.31,213252.17,2021
+945,NSW,Wollongong,Fairy Meadow,49,45-54,Bachelor,Science,Full-time,1679.15,87315.84,162711.74,2021
+946,NSW,Wollongong,Dapto,55,55-64,Bachelor,Science,Full-time,1879.26,97721.68,195603.67,2021
+947,NSW,Wollongong,Corrimal,24,18-24,Postgraduate,Arts,Full-time,1693.92,88083.81,110221.83,2021
+948,NSW,Shellharbour,Shellharbour,29,25-34,Postgraduate,Health,Full-time,1778.73,92494.07,218490.7,2021
+949,NSW,Wollongong,Corrimal,47,45-54,Bachelor,Education,Unemployed,266.35,13850.29,25781.59,2021
+950,NSW,Wollongong,Fairy Meadow,53,45-54,Certificate,Computer Science,Full-time,1857.91,96611.35,226058.51,2021
+951,NSW,Wollongong,Dapto,30,25-34,Postgraduate,Arts,Full-time,1658.6,86247.17,191074.76,2021
+952,NSW,Wollongong,Wollongong,38,35-44,Bachelor,Health,Full-time,1649.4,85768.91,151258.32,2021
+953,NSW,Wollongong,Warrawong,40,35-44,Bachelor,Computer Science,Full-time,1852.02,96304.9,210914.11,2021
+954,NSW,Wollongong,Figtree,18,18-24,Diploma,Health,Part-time,853.91,44403.33,93052.22,2021
+955,NSW,Wollongong,Port Kembla,27,25-34,Diploma,Computer Science,Full-time,1598.0,83096.17,143707.03,2021
+956,NSW,Wollongong,Fairy Meadow,34,25-34,Diploma,Health,Full-time,1450.85,75444.41,114175.97,2021
+957,NSW,Wollongong,Warrawong,48,45-54,Certificate,Computer Science,Student,727.07,37807.62,83249.45,2021
+958,NSW,Wollongong,Figtree,35,35-44,High School,Computer Science,Full-time,1450.01,75400.39,126758.75,2021
+959,NSW,Wollongong,Wollongong,28,25-34,Certificate,Engineering,Full-time,1364.19,70938.13,126220.62,2021
+960,NSW,Wollongong,Wollongong,33,25-34,Certificate,Business,Full-time,1351.86,70296.64,157882.33,2021
+961,NSW,Wollongong,Fairy Meadow,25,25-34,Bachelor,Health,Full-time,1545.12,80346.49,189489.13,2021
+962,NSW,Shellharbour,Shellharbour,39,35-44,Bachelor,Health,Part-time,1110.34,57737.81,74072.61,2021
+963,NSW,Wollongong,Figtree,42,35-44,Certificate,Health,Full-time,1429.2,74318.17,166173.62,2021
+964,NSW,Kiama,Kiama Downs,25,25-34,Bachelor,Science,Full-time,1491.21,77543.1,154485.55,2021
+965,NSW,Wollongong,Corrimal,28,25-34,Certificate,Computer Science,Full-time,1628.45,84679.45,99062.81,2021
+966,NSW,Kiama,Kiama Downs,42,35-44,Bachelor,Health,Full-time,1713.32,89092.72,172178.26,2021
+967,NSW,Wollongong,Port Kembla,40,35-44,Diploma,Health,Full-time,1623.62,84428.3,114622.55,2021
+968,NSW,Wollongong,Wollongong,27,25-34,Diploma,Arts,Full-time,916.37,47651.29,66791.53,2021
+969,NSW,Wollongong,Figtree,38,35-44,High School,Education,Part-time,643.23,33447.79,79417.05,2021
+970,NSW,Shellharbour,Shellharbour,35,35-44,Diploma,Business,Full-time,1388.0,72176.23,126858.84,2021
+971,NSW,Wollongong,Figtree,23,18-24,Bachelor,Business,Part-time,938.95,48825.44,88392.9,2021
+972,NSW,Wollongong,Warrawong,35,35-44,Postgraduate,Business,Full-time,1978.8,102897.78,181973.28,2021
+973,NSW,Shellharbour,Shellharbour,26,25-34,High School,Engineering,Full-time,1375.32,71516.49,112982.4,2021
+974,NSW,Wollongong,Fairy Meadow,41,35-44,Certificate,Health,Part-time,1045.34,54357.67,107149.71,2021
+975,NSW,Wollongong,Wollongong,31,25-34,Postgraduate,Arts,Full-time,1870.19,97249.91,201135.27,2021
+976,NSW,Wollongong,Port Kembla,44,35-44,Bachelor,Engineering,Part-time,1050.71,54636.9,108389.8,2021
+977,NSW,Wollongong,Wollongong,42,35-44,High School,Business,Unemployed,229.21,11918.8,18230.57,2021
+978,NSW,Wollongong,Fairy Meadow,39,35-44,Postgraduate,Engineering,Full-time,2176.69,113187.76,247307.99,2021
+979,NSW,Shellharbour,Shellharbour,41,35-44,Diploma,Health,Full-time,1566.68,81467.6,116508.41,2021
+980,NSW,Wollongong,Fairy Meadow,30,25-34,High School,Arts,Full-time,948.8,49337.7,66061.84,2021
+981,NSW,Wollongong,Corrimal,19,18-24,Bachelor,Science,Part-time,916.21,47643.08,82013.73,2021
+982,NSW,Shellharbour,Shellharbour,41,35-44,Bachelor,Arts,Unemployed,243.11,12641.79,27552.94,2021
+983,NSW,Wollongong,Wollongong,50,45-54,Postgraduate,Science,Full-time,2168.05,112738.55,170816.23,2021
+984,NSW,Wollongong,Warrawong,18,18-24,High School,Education,Part-time,510.74,26558.7,35116.33,2021
+985,NSW,Shellharbour,Shellharbour,25,25-34,Bachelor,Engineering,Part-time,1122.48,58368.77,92027.12,2021
+986,NSW,Wollongong,Figtree,46,45-54,Bachelor,Business,Full-time,1897.11,98649.84,132142.84,2021
+987,NSW,Wollongong,Unanderra,29,25-34,Bachelor,Business,Full-time,1700.79,88440.9,152422.71,2021
+988,NSW,Shellharbour,Shellharbour,40,35-44,High School,Engineering,Full-time,1239.71,64465.13,139103.42,2021
+989,NSW,Shellharbour,Shellharbour,45,45-54,Postgraduate,Computer Science,Full-time,2356.99,122563.52,257259.65,2021
+990,NSW,Wollongong,Corrimal,20,18-24,High School,Education,Student,316.34,16449.64,32495.48,2021
+991,NSW,Wollongong,Figtree,33,25-34,Bachelor,Health,Full-time,1792.7,93220.45,193746.75,2021
+992,NSW,Shellharbour,Shellharbour,46,45-54,Diploma,Science,Part-time,965.85,50224.28,85769.84,2021
+993,NSW,Wollongong,Fairy Meadow,18,18-24,Bachelor,Education,Student,626.73,32590.0,69317.43,2021
+994,NSW,Wollongong,Dapto,40,35-44,High School,Business,Part-time,799.89,41594.09,86310.45,2021
+995,NSW,Wollongong,Wollongong,46,45-54,High School,Health,Full-time,1263.03,65677.33,137679.9,2021
+996,NSW,Wollongong,Wollongong,58,55-64,Bachelor,Engineering,Part-time,1322.67,68778.87,141556.3,2021
+997,NSW,Kiama,Kiama Downs,40,35-44,Diploma,Health,Full-time,1605.99,83511.26,101020.74,2021
+998,NSW,Wollongong,Corrimal,44,35-44,Bachelor,Business,Unemployed,301.8,15693.7,33847.14,2021
+999,NSW,Kiama,Kiama Downs,18,18-24,Diploma,Health,Part-time,793.03,41237.63,65482.12,2021
+1000,NSW,Wollongong,Fairy Meadow,41,35-44,Bachelor,Education,Full-time,1472.43,76566.16,111751.5,2021

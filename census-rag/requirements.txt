@@ -1,0 +1,33 @@
+# Core app
+pandas>=2.2.2
+numpy>=1.26.4
+streamlit>=1.41.1
+plotly>=5.24.1
+python-dotenv>=1.0.1
+
+# RAG stack (Python equivalent for LangChain4j-style pipeline)
+langchain>=0.3.15
+langchain-community>=0.3.15
+langchain-huggingface>=0.1.2
+faiss-cpu>=1.9.0.post1
+rank-bm25>=0.2.2
+sentence-transformers>=3.3.1
+
+# Model + fine-tune
+transformers>=4.47.1
+torch>=2.5.1
+accelerate>=1.2.1
+peft>=0.14.0
+trl>=0.13.0
+huggingface-hub>=0.27.1
+datasets>=3.2.0
+
+# GPU-only fine-tuning helpers (RunPod Linux)
+unsloth ; platform_system == "Linux"
+bitsandbytes ; platform_system == "Linux"
+
+# Evaluation + tracking
+ragas>=0.2.10
+mlflow>=2.19.0
+
+# Note: langchain4j is a Java library and not published on PyPI.

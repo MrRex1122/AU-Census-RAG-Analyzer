@@ -1,0 +1,57 @@
+[
+  {
+    "question": "Average income Wollongong CS grads?",
+    "answer": "Average weekly income is about AUD 1,510 (annualized AUD 78,508) based on 36 records for Wollongong, Computer Science, all education levels.",
+    "contexts": [
+      "Census year: 2021\nState: NSW\nSuburb: Wollongong\nLGA: Wollongong\nAge: 18\nAge group: 18-24\nEducation level: Bachelor\nField of study: Computer Science\nEmployment status: Part-time\nWeekly income AUD: 1049.60\nAnnual income AUD: 54579.31",
+      "Census year: 2021\nState: NSW\nSuburb: Wollongong\nLGA: Wollongong\nAge: 24\nAge group: 18-24\nEducation level: Postgraduate\nField of study: Computer Science\nEmployment status: Unemployed\nWeekly income AUD: 332.55\nAnnual income AUD: 17292.40",
+      "Census year: 2021\nState: NSW\nSuburb: Wollongong\nLGA: Wollongong\nAge: 22\nAge group: 18-24\nEducation level: High School\nField of study: Computer Science\nEmployment status: Student\nWeekly income AUD: 549.36\nAnnual income AUD: 28566.97",
+      "Census year: 2021\nState: NSW\nSuburb: Wollongong\nLGA: Wollongong\nAge: 47\nAge group: 45-54\nEducation level: Bachelor\nField of study: Computer Science\nEmployment status: Unemployed\nWeekly income AUD: 312.99\nAnnual income AUD: 16275.51"
+    ],
+    "ground_truth": "AUD 1,505 weekly"
+  },
+  {
+    "question": "What is the average weekly income for Engineering Bachelor residents in Dapto?",
+    "answer": "Average weekly income is about AUD 1,677 (annualized AUD 87,184) based on 6 records for Dapto, Engineering, Bachelor.",
+    "contexts": [
+      "Census year: 2021\nState: NSW\nSuburb: Dapto\nLGA: Wollongong\nAge: 26\nAge group: 25-34\nEducation level: Bachelor\nField of study: Engineering\nEmployment status: Full-time\nWeekly income AUD: 1666.99\nAnnual income AUD: 86683.50",
+      "Census year: 2021\nState: NSW\nSuburb: Dapto\nLGA: Wollongong\nAge: 43\nAge group: 35-44\nEducation level: Bachelor\nField of study: Engineering\nEmployment status: Part-time\nWeekly income AUD: 1094.67\nAnnual income AUD: 56922.76",
+      "Census year: 2021\nState: NSW\nSuburb: Dapto\nLGA: Wollongong\nAge: 40\nAge group: 35-44\nEducation level: Diploma\nField of study: Engineering\nEmployment status: Unemployed\nWeekly income AUD: 271.30\nAnnual income AUD: 14107.57",
+      "Census year: 2021\nState: NSW\nSuburb: Dapto\nLGA: Wollongong\nAge: 22\nAge group: 18-24\nEducation level: Diploma\nField of study: Engineering\nEmployment status: Full-time\nWeekly income AUD: 1617.21\nAnnual income AUD: 84094.83"
+    ],
+    "ground_truth": "AUD 1,677 weekly"
+  },
+  {
+    "question": "Average income for Health Bachelor in Fairy Meadow?",
+    "answer": "Average weekly income is about AUD 1,463 (annualized AUD 76,053) based on 3 records for Fairy Meadow, Health, Bachelor.",
+    "contexts": [
+      "Census year: 2021\nState: NSW\nSuburb: Fairy Meadow\nLGA: Wollongong\nAge: 50\nAge group: 45-54\nEducation level: Bachelor\nField of study: Health\nEmployment status: Part-time\nWeekly income AUD: 1187.88\nAnnual income AUD: 61769.92",
+      "Census year: 2021\nState: NSW\nSuburb: Fairy Meadow\nLGA: Wollongong\nAge: 44\nAge group: 35-44\nEducation level: Bachelor\nField of study: Health\nEmployment status: Full-time\nWeekly income AUD: 1654.67\nAnnual income AUD: 86042.82",
+      "Census year: 2021\nState: NSW\nSuburb: Fairy Meadow\nLGA: Wollongong\nAge: 33\nAge group: 25-34\nEducation level: Postgraduate\nField of study: Health\nEmployment status: Full-time\nWeekly income AUD: 1937.80\nAnnual income AUD: 100765.60",
+      "Census year: 2021\nState: NSW\nSuburb: Fairy Meadow\nLGA: Wollongong\nAge: 22\nAge group: 18-24\nEducation level: Diploma\nField of study: Health\nEmployment status: Part-time\nWeekly income AUD: 866.31\nAnnual income AUD: 45048.02"
+    ],
+    "ground_truth": "AUD 1,463 weekly"
+  },
+  {
+    "question": "Average weekly income for Business Bachelor in Shellharbour?",
+    "answer": "Average weekly income is about AUD 1,444 (annualized AUD 75,081) based on 5 records for Shellharbour, Business, Bachelor.",
+    "contexts": [
+      "Census year: 2021\nState: NSW\nSuburb: Shellharbour\nLGA: Shellharbour\nAge: 18\nAge group: 18-24\nEducation level: Diploma\nField of study: Business\nEmployment status: Part-time\nWeekly income AUD: 874.17\nAnnual income AUD: 45456.99",
+      "Census year: 2021\nState: NSW\nSuburb: Shellharbour\nLGA: Shellharbour\nAge: 18\nAge group: 18-24\nEducation level: Bachelor\nField of study: Business\nEmployment status: Full-time\nWeekly income AUD: 1500.16\nAnnual income AUD: 78008.45",
+      "Census year: 2021\nState: NSW\nSuburb: Shellharbour\nLGA: Shellharbour\nAge: 42\nAge group: 35-44\nEducation level: Postgraduate\nField of study: Business\nEmployment status: Full-time\nWeekly income AUD: 2037.85\nAnnual income AUD: 105968.22",
+      "Census year: 2021\nState: NSW\nSuburb: Shellharbour\nLGA: Shellharbour\nAge: 25\nAge group: 25-34\nEducation level: Certificate\nField of study: Business\nEmployment status: Full-time\nWeekly income AUD: 1307.21\nAnnual income AUD: 67974.96"
+    ],
+    "ground_truth": "AUD 1,444 weekly"
+  },
+  {
+    "question": "Average weekly income for Science Bachelor in Warrawong?",
+    "answer": "Average weekly income is about AUD 1,178 (annualized AUD 61,273) based on 3 records for Warrawong, Science, Bachelor.",
+    "contexts": [
+      "Census year: 2021\nState: NSW\nSuburb: Warrawong\nLGA: Wollongong\nAge: 34\nAge group: 25-34\nEducation level: Bachelor\nField of study: Science\nEmployment status: Unemployed\nWeekly income AUD: 242.10\nAnnual income AUD: 12589.44",
+      "Census year: 2021\nState: NSW\nSuburb: Warrawong\nLGA: Wollongong\nAge: 38\nAge group: 35-44\nEducation level: Bachelor\nField of study: Science\nEmployment status: Full-time\nWeekly income AUD: 1766.81\nAnnual income AUD: 91874.30",
+      "Census year: 2021\nState: NSW\nSuburb: Warrawong\nLGA: Wollongong\nAge: 34\nAge group: 25-34\nEducation level: Bachelor\nField of study: Computer Science\nEmployment status: Full-time\nWeekly income AUD: 1955.19\nAnnual income AUD: 101669.84",
+      "Census year: 2021\nState: NSW\nSuburb: Warrawong\nLGA: Wollongong\nAge: 60\nAge group: 55-64\nEducation level: High School\nField of study: Science\nEmployment status: Part-time\nWeekly income AUD: 616.46\nAnnual income AUD: 32055.94"
+    ],
+    "ground_truth": "AUD 1,178 weekly"
+  }
+]
