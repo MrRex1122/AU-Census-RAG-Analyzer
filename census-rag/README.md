@@ -1,22 +1,22 @@
 # AU Census RAG Analyzer
 
-End-to-end pet project for UOW resume proof: AU Census 2021 RAG chatbot + dashboard with LoRA fine-tuning, MLflow experiment tracking, and RAGAS evaluation.
+End-to-end educational project for UOW-ready portfolio proof:
+- RAG over AU Census-style data (Wollongong/NSW focus)
+- Streamlit dashboard
+- LoRA fine-tuning (RunPod GPU)
+- Evaluation (RAGAS + fallback proxies)
+- Experiment tracking (MLflow)
 
-## Why this project
-This repo is designed to close practical gaps in:
-- LangChain-style RAG engineering (LangChain4j-equivalent flow implemented in Python)
-- LLM fine-tuning with LoRA/PEFT on GPU
-- MLOps workflow with MLflow
-- Retrieval QA evaluation with RAGAS
+This repository is intentionally written with many comments and examples to be easy to study.
 
-## Features
-- Streamlit dashboard for interactive census Q&A and charts
-- Hybrid retrieval: FAISS dense + BM25 sparse
-- LoRA fine-tune script for `Llama-3.2-1B-Instruct` (RunPod GPU)
-- Evaluation pipeline that logs RAGAS metrics (or proxy fallback) to MLflow
-- Synthetic `Wollongong/NSW` census-like dataset (1000 rows)
+## 1. What You Learn
+- How to convert tabular census rows into retrievable text documents.
+- How to combine BM25 + FAISS in a hybrid retriever.
+- How to add deterministic numeric answering for stable analytics.
+- How to fine-tune Llama 3.2 1B with LoRA adapters.
+- How to log runs and metrics in MLflow.
 
-## Repo Structure
+## 2. Project Structure
 ```text
 census-rag/
   data/
@@ -33,7 +33,7 @@ census-rag/
   README.md
 ```
 
-## Setup
+## 3. Install
 ```bash
 cd census-rag
 python -m venv .venv
@@ -41,36 +41,62 @@ source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Local CPU Workflow (RAG + Eval + UI)
-1. Build/query RAG chain:
+## 4. Local CPU Workflow (Recommended First)
+### 4.1 Query RAG directly
 ```bash
 python src/rag_chain.py --question "Avg income Wollongong CS grads?" --no_llm
 ```
 
-2. Start MLflow UI:
+Expected style of output:
+```text
+ANSWER
+Average weekly income is about AUD ... based on ... records ...
+
+SOURCES
+1. row_id=...
+2. row_id=...
+```
+
+### 4.2 Run evaluation and log to MLflow
+```bash
+python src/eval_ragas.py --disable_llm --mlflow_uri file:./mlruns
+```
+
+If evaluator API keys are missing, script falls back to proxy metrics and still logs a valid MLflow run.
+
+### 4.3 Open MLflow UI
+Linux/macOS:
 ```bash
 bash run_mlflow.sh
-# open http://127.0.0.1:5000
 ```
-Windows PowerShell alternative:
+Windows PowerShell:
 ```powershell
 python -m mlflow ui --host 127.0.0.1 --port 5000
 ```
+Open: `http://127.0.0.1:5000`
 
-3. Run evaluation:
+### 4.4 Launch Streamlit dashboard
 ```bash
-python src/eval_ragas.py --disable_llm
+python -m streamlit run streamlit_app.py
 ```
-If no evaluator API key is configured, the script automatically logs proxy metrics and still records the run in MLflow.
+Open: `http://localhost:8501`
 
-4. Launch Streamlit:
-```bash
-streamlit run streamlit_app.py
-# open http://localhost:8501
-```
+More ready-to-run prompt examples:
+- `examples/queries_and_outputs.md`
 
-## RunPod GPU Workflow (LoRA fine-tune only)
+## 5. Example Questions (Copy/Paste)
+- `Avg income Wollongong CS grads?`
+- `Average weekly income for Engineering Bachelor residents in Dapto?`
+- `Average income for Health Bachelor in Fairy Meadow?`
+- `Compare average weekly income for Business in Shellharbour vs Wollongong`
+- `Show income trend by suburb for Science graduates`
+
+## 6. RunPod GPU Workflow (Fine-Tune Only)
+Use GPU for `src/finetune_lora.py` only.
+
 ```bash
+cd census-rag
+export HF_TOKEN=hf_xxx
 python src/finetune_lora.py \
   --data_path data/wollongong_census.csv \
   --max_steps 60 \
@@ -79,35 +105,64 @@ python src/finetune_lora.py \
   --push_to_hub
 ```
 
-Environment variable needed for HF push:
-```bash
-export HF_TOKEN=hf_xxx
-```
+After success:
+- Adapter is saved in `artifacts/lora_adapter`
+- Optional push target: `https://huggingface.co/MrRex1122/au-census-rag-llama`
 
-## Docker (Streamlit)
+## 7. Docker (Streamlit)
 ```bash
 docker build -t au-census-rag .
 docker run -p 8501:8501 au-census-rag
 ```
 
-## Metrics Snapshot
-Target benchmark after LoRA tuning and prompt/retrieval refinement:
+## 8. File-by-File Learning Guide
+### `src/rag_chain.py`
+- Builds searchable docs from CSV rows.
+- Creates FAISS index and BM25 retriever.
+- Uses weighted ensemble retrieval.
+- Supports deterministic numeric answer path (good for income questions).
+- Optionally loads base model + LoRA adapter.
 
+### `src/eval_ragas.py`
+- Defines fixed evaluation question set.
+- Computes predictions with the same RAG chain as app.
+- Tries official RAGAS metrics first.
+- Falls back to proxy metrics when evaluator backend is unavailable.
+- Logs params/metrics/artifacts to MLflow.
+
+### `src/finetune_lora.py`
+- Converts dataframe rows and aggregates into instruction samples.
+- Fine-tunes LoRA adapters with Unsloth + TRL.
+- Saves adapter and metadata.
+- Optionally pushes to Hugging Face Hub.
+
+### `streamlit_app.py`
+- Caches RAG object for fast reruns.
+- Provides chat UI + Plotly chart + source snippets.
+- Includes CPU mode toggle for lightweight local use.
+
+## 9. Metrics Target
 | Metric | Target |
 |---|---:|
 | RAGAS Faithfulness | 0.85+ |
 | RAGAS Context Recall | 0.85+ |
 
-Use `src/eval_ragas.py` + MLflow runs as the source of truth.
+Use MLflow runs as the source of truth.
 
-## Demo
-- Video walkthrough: `TODO: add Loom/YouTube link`
-- Example query: `Avg income Wollongong CS grads?`
+## 10. Resume "Gaps Filled" Statement
+This project demonstrates practical skills in:
+- LoRA fine-tuning and adapter publishing
+- Hybrid RAG design and retrieval debugging
+- Evaluation with RAGAS and fallback strategy
+- MLOps experiment tracking with MLflow
 
-## Data Notes
-- Current dataset is synthetic and AU-themed for rapid prototyping.
-- Next step: integrate real ABS Census tables and map field/region joins.
+## 11. Important Compatibility Note
+`langchain4j` is Java-only and not available on PyPI.
+This repo implements the same workflow pattern using Python LangChain components so everything runs in VS Code.
 
-## Important Compatibility Note
-`langchain4j` is Java-only and is not available as a PyPI package.
-This repo implements the same hybrid RAG pattern using Python LangChain modules to keep the project fully runnable in VS Code.
+## 12. Next Upgrade (Real ABS Data)
+Current dataset is synthetic for rapid development.
+Next step:
+1. Add real ABS Census tables.
+2. Normalize field names and geographic joins.
+3. Re-run eval and compare synthetic vs real-data performance.

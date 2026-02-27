@@ -1,8 +1,24 @@
 #!/usr/bin/env python
 """LoRA fine-tuning script for AU Census Q&A on RunPod GPU.
 
-Run example:
-python src/finetune_lora.py --max_steps 60 --push_to_hub
+This file is intentionally heavily commented for study purposes.
+
+What this script does:
+1. Loads synthetic AU Census rows from CSV.
+2. Builds instruction-style Q/A samples.
+3. Fine-tunes Llama 3.2 1B Instruct with LoRA adapters (via Unsloth + TRL).
+4. Saves adapter weights locally.
+5. Optionally pushes adapter to Hugging Face.
+
+Example runs:
+- Quick local syntax/argument check (no training, just show help):
+  python src/finetune_lora.py --help
+
+- Train on RunPod GPU for 60 steps:
+  python src/finetune_lora.py --max_steps 60
+
+- Train and push adapter to HF:
+  python src/finetune_lora.py --max_steps 60 --push_to_hub --hf_repo MrRex1122/au-census-rag-llama
 """
 
 from __future__ import annotations
@@ -17,6 +33,7 @@ import pandas as pd
 from datasets import Dataset
 from huggingface_hub import HfApi
 
+# System prompt is injected into every training sample to anchor answer style.
 SYSTEM_PROMPT = (
     "You are an assistant for Australian Census 2021 analytics. "
     "Answer with concise numeric evidence in AUD and mention NSW/Wollongong context when relevant."
@@ -24,6 +41,13 @@ SYSTEM_PROMPT = (
 
 
 def parse_args() -> argparse.Namespace:
+    """Define and parse CLI arguments.
+
+    Notes for learners:
+    - Keep defaults aligned with your repo layout so the script runs with minimal flags.
+    - Expose main training hyperparameters as CLI args for reproducibility.
+    """
+
     parser = argparse.ArgumentParser(description="Fine-tune Llama3.2-1B LoRA on census synthetic data.")
     parser.add_argument("--data_path", type=Path, default=Path("data/wollongong_census.csv"))
     parser.add_argument("--model_name", type=str, default="unsloth/Llama-3.2-1B-Instruct")
@@ -39,6 +63,11 @@ def parse_args() -> argparse.Namespace:
 
 
 def format_instruction(question: str, answer: str) -> str:
+    """Create a single instruction-formatted training text.
+
+    We use an instruction template that resembles Llama instruct chat formatting.
+    """
+
     return (
         "<s>[INST] <<SYS>>\n"
         f"{SYSTEM_PROMPT}\n"
@@ -48,8 +77,17 @@ def format_instruction(question: str, answer: str) -> str:
 
 
 def build_training_examples(df: pd.DataFrame) -> List[dict]:
+    """Convert tabular census data into text-supervised instruction examples.
+
+    Strategy:
+    - Group-level samples teach aggregate reasoning (means/counts).
+    - Row-level samples teach concrete profile summarization.
+    - A mix of both helps the model answer analytics + profile style prompts.
+    """
+
     rows: List[dict] = []
 
+    # Aggregate by core demographic dimensions to generate "average income" Q/A pairs.
     grouped = (
         df.groupby(["suburb", "field_of_study", "education_level"], dropna=False)["weekly_income_aud"]
         .agg(["mean", "count"])
@@ -78,6 +116,7 @@ def build_training_examples(df: pd.DataFrame) -> List[dict]:
         rows.append({"text": format_instruction(q2, a2)})
 
     # Add direct row-level supervision for diversity.
+    # This keeps samples concrete and prevents the model from learning only aggregates.
     sampled = df.sample(min(400, len(df)), random_state=42)
     for _, row in sampled.iterrows():
         q = (
@@ -94,6 +133,8 @@ def build_training_examples(df: pd.DataFrame) -> List[dict]:
 
 
 def push_adapter_to_hf(local_dir: Path, repo_id: str) -> None:
+    """Upload saved LoRA adapter artifacts to Hugging Face Hub."""
+
     token = os.getenv("HF_TOKEN")
     if not token:
         raise RuntimeError("HF_TOKEN is required to push adapter to Hugging Face.")
@@ -104,8 +145,17 @@ def push_adapter_to_hf(local_dir: Path, repo_id: str) -> None:
 
 
 def main() -> None:
+    """Main training entrypoint.
+
+    Important:
+    - This script is intended for Linux GPU environments (RunPod).
+    - It will fail intentionally on local CPU-only setups if Unsloth is unavailable.
+    """
+
     args = parse_args()
 
+    # Import heavy GPU dependencies inside main so simply importing this module
+    # in other scripts does not force the full training stack.
     try:
         from unsloth import FastLanguageModel, is_bfloat16_supported
     except Exception as exc:  # pragma: no cover - depends on RunPod environment
@@ -119,12 +169,14 @@ def main() -> None:
     if not args.data_path.exists():
         raise FileNotFoundError(f"Data file not found: {args.data_path}")
 
+    # 1) Load data and build instruction dataset.
     df = pd.read_csv(args.data_path)
     examples = build_training_examples(df)
     dataset = Dataset.from_list(examples)
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
 
+    # 2) Load base model in 4-bit for memory efficiency.
     max_seq_length = 1024
     model, tokenizer = FastLanguageModel.from_pretrained(
         model_name=args.model_name,
@@ -133,6 +185,7 @@ def main() -> None:
         load_in_4bit=True,
     )
 
+    # 3) Attach LoRA adapter modules.
     model = FastLanguageModel.get_peft_model(
         model,
         r=16,
@@ -152,6 +205,7 @@ def main() -> None:
         random_state=args.seed,
     )
 
+    # 4) Configure trainer.
     training_args = TrainingArguments(
         output_dir=str(args.output_dir),
         max_steps=args.max_steps,
@@ -179,11 +233,14 @@ def main() -> None:
         args=training_args,
     )
 
+    # 5) Run training.
     train_result = trainer.train()
 
+    # 6) Persist adapter + tokenizer.
     model.save_pretrained(str(args.output_dir))
     tokenizer.save_pretrained(str(args.output_dir))
 
+    # Save a compact metadata file for experiment traceability.
     metadata = {
         "model_name": args.model_name,
         "max_steps": args.max_steps,

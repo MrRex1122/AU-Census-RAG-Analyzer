@@ -1,8 +1,26 @@
 #!/usr/bin/env python
 """Hybrid RAG chain for AU Census queries.
 
-This is a Python implementation of a LangChain4j-style retrieval workflow
-for local CPU inference and optional LoRA-adapted generation.
+This file is intentionally heavily commented for learning.
+
+Architecture (LangChain4j-style, implemented in Python):
+1. Load tabular census CSV.
+2. Convert each row into a text document with metadata.
+3. Build hybrid retriever:
+   - Sparse BM25 (keyword relevance)
+   - Dense FAISS (semantic relevance)
+4. Optionally load base LLM + LoRA adapter for answer generation.
+5. Return answer + source rows + chart dataframe.
+
+CLI examples:
+- CPU-only deterministic analytics mode:
+  python src/rag_chain.py --question "Avg income Wollongong CS grads?" --no_llm
+
+- With model generation enabled:
+  python src/rag_chain.py --question "What is average income for Engineering graduates in Dapto?"
+
+- Custom data/index paths:
+  python src/rag_chain.py --question "Average income in Shellharbour?" --csv_path data/wollongong_census.csv --index_dir artifacts/faiss_index
 """
 
 from __future__ import annotations
@@ -12,7 +30,7 @@ import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple
+from typing import Dict, List, Optional
 
 import pandas as pd
 from langchain_community.retrievers import BM25Retriever
@@ -20,6 +38,9 @@ from langchain_community.vectorstores import FAISS
 from langchain_core.documents import Document
 from langchain_huggingface import HuggingFaceEmbeddings
 
+# Compatibility import:
+# - langchain_classic hosts EnsembleRetriever in newer LangChain layout.
+# - fallback kept for older versions.
 try:
     from langchain_classic.retrievers import EnsembleRetriever
 except ImportError:  # pragma: no cover
@@ -28,12 +49,16 @@ except ImportError:  # pragma: no cover
 
 @dataclass
 class QueryResult:
+    """Response bundle returned by the RAG pipeline."""
+
     answer: str
     sources: List[Dict]
     chart_df: pd.DataFrame
 
 
 class AUCensusRAGChain:
+    """Main RAG service class used by CLI, evaluation, and Streamlit UI."""
+
     def __init__(
         self,
         csv_path: Path = Path("data/wollongong_census.csv"),
@@ -44,6 +69,7 @@ class AUCensusRAGChain:
         top_k: int = 4,
         disable_llm: bool = False,
     ) -> None:
+        # Store runtime configuration.
         self.csv_path = Path(csv_path)
         self.index_dir = Path(index_dir)
         self.embedding_model = embedding_model
@@ -55,19 +81,27 @@ class AUCensusRAGChain:
         if not self.csv_path.exists():
             raise FileNotFoundError(f"CSV not found: {self.csv_path}")
 
+        # Load tabular data once and keep in memory.
         self.df = pd.read_csv(self.csv_path)
         self.suburbs = sorted(self.df["suburb"].dropna().unique().tolist())
 
+        # Build embeddings + retrieval components.
         self.embeddings = HuggingFaceEmbeddings(model_name=self.embedding_model)
         self.documents = self._load_or_create_documents()
         self.vectorstore = self._load_or_create_index()
         self.retriever = self._build_hybrid_retriever()
+
+        # Generator is optional; for local CPU demos --no_llm keeps things lightweight.
         self.generator = None if self.disable_llm else self._try_load_generator()
 
     def _docs_path(self) -> Path:
+        """JSONL cache path for converted documents."""
+
         return self.index_dir / "docs.jsonl"
 
     def _load_or_create_documents(self) -> List[Document]:
+        """Load documents from cache, or generate them from CSV if missing."""
+
         docs_path = self._docs_path()
         if docs_path.exists():
             docs: List[Document] = []
@@ -79,6 +113,7 @@ class AUCensusRAGChain:
             if docs:
                 return docs
 
+        # Cache miss: build documents from dataframe rows.
         docs = self._build_documents_from_df(self.df)
         self.index_dir.mkdir(parents=True, exist_ok=True)
         with docs_path.open("w", encoding="utf-8") as f:
@@ -88,6 +123,13 @@ class AUCensusRAGChain:
 
     @staticmethod
     def _build_documents_from_df(df: pd.DataFrame) -> List[Document]:
+        """Turn each census row into a text chunk with searchable metadata.
+
+        Why row-level documents?
+        - Easy traceability in the UI (row_id, suburb, field).
+        - Good enough for small prototype datasets.
+        """
+
         docs: List[Document] = []
         for _, row in df.iterrows():
             content = (
@@ -114,6 +156,8 @@ class AUCensusRAGChain:
         return docs
 
     def _load_or_create_index(self) -> FAISS:
+        """Load persistent FAISS index if present, otherwise build and save it."""
+
         faiss_path = self.index_dir / "faiss"
         if faiss_path.exists():
             return FAISS.load_local(
@@ -128,17 +172,27 @@ class AUCensusRAGChain:
         return vectorstore
 
     def _build_hybrid_retriever(self) -> EnsembleRetriever:
+        """Compose BM25 + dense FAISS retrievers into one weighted retriever."""
+
         bm25_retriever = BM25Retriever.from_documents(self.documents)
         bm25_retriever.k = self.top_k
 
         dense_retriever = self.vectorstore.as_retriever(search_kwargs={"k": self.top_k})
 
+        # Dense gets higher weight for semantic matching, BM25 still helps exact terms.
         return EnsembleRetriever(
             retrievers=[bm25_retriever, dense_retriever],
             weights=[0.35, 0.65],
         )
 
     def _try_load_generator(self):
+        """Attempt to load base model (+ optional LoRA adapter).
+
+        Returns:
+        - A text-generation pipeline on success.
+        - None on any failure, so query() can still answer via structured logic.
+        """
+
         try:
             import torch
             from transformers import AutoModelForCausalLM, AutoTokenizer, pipeline
@@ -150,6 +204,7 @@ class AUCensusRAGChain:
             )
             tokenizer = AutoTokenizer.from_pretrained(self.base_model)
 
+            # If adapter exists, merge it on top of base model.
             if self.adapter_path and self.adapter_path.exists():
                 from peft import PeftModel
 
@@ -168,9 +223,13 @@ class AUCensusRAGChain:
 
     @staticmethod
     def _normalize(text: str) -> str:
+        """Normalize user text before keyword extraction."""
+
         return re.sub(r"\s+", " ", text.lower()).strip()
 
     def _extract_suburb(self, question: str) -> Optional[str]:
+        """Best-effort suburb detector using known suburb names."""
+
         q = self._normalize(question)
         for suburb in self.suburbs:
             if suburb.lower() in q:
@@ -180,6 +239,8 @@ class AUCensusRAGChain:
         return None
 
     def _extract_field(self, question: str) -> Optional[str]:
+        """Map common user keywords to canonical field_of_study labels."""
+
         q = self._normalize(question)
         mapping = {
             "Computer Science": ["computer science", "cs", "software", "it graduate", "ict"],
@@ -196,6 +257,8 @@ class AUCensusRAGChain:
         return None
 
     def _extract_education(self, question: str) -> Optional[str]:
+        """Map phrasing like 'graduates' or 'postgrad' to education labels."""
+
         q = self._normalize(question)
         if "postgrad" in q or "master" in q or "phd" in q:
             return "Postgraduate"
@@ -206,6 +269,14 @@ class AUCensusRAGChain:
         return None
 
     def _structured_income_answer(self, question: str) -> Optional[str]:
+        """Deterministic answer path for average income questions.
+
+        This path is useful for:
+        - CPU-only mode
+        - Stable evaluation baselines
+        - Guarding against LLM hallucinations on numeric questions
+        """
+
         q = self._normalize(question)
         if "income" not in q or not any(token in q for token in ["avg", "average", "mean"]):
             return None
@@ -240,6 +311,8 @@ class AUCensusRAGChain:
         )
 
     def _llm_answer(self, question: str, contexts: List[Document]) -> Optional[str]:
+        """Generate free-form answer from retrieved contexts if LLM pipeline is available."""
+
         if self.generator is None:
             return None
 
@@ -262,6 +335,11 @@ class AUCensusRAGChain:
             return None
 
     def _build_chart_df(self, question: str) -> pd.DataFrame:
+        """Create chart-ready data (mean weekly income by suburb).
+
+        If a field is detected (e.g., Engineering), chart is filtered to that field.
+        """
+
         field = self._extract_field(question)
         filtered = self.df.copy()
         if field:
@@ -276,12 +354,19 @@ class AUCensusRAGChain:
         return chart_df
 
     def query(self, question: str) -> QueryResult:
+        """Execute full query flow and return answer + sources + chart data."""
+
+        # 1) Retrieve candidate contexts.
         contexts = self.retriever.invoke(question)
         contexts = contexts[: self.top_k]
 
+        # 2) Try deterministic numeric answer path.
         structured = self._structured_income_answer(question)
+
+        # 3) Optionally ask LLM for natural-language summary.
         generated = self._llm_answer(question, contexts)
 
+        # 4) Combine outputs.
         if structured and generated:
             answer = f"{structured}\n\nModel summary: {generated}"
         elif structured:
@@ -291,6 +376,7 @@ class AUCensusRAGChain:
         else:
             answer = "Based on retrieved census records, I could not compute a confident direct answer."
 
+        # 5) Format source snippets for UI and debugging.
         sources = []
         for doc in contexts:
             meta = dict(doc.metadata)
@@ -301,6 +387,8 @@ class AUCensusRAGChain:
 
 
 def parse_args() -> argparse.Namespace:
+    """CLI argument parser for standalone querying."""
+
     parser = argparse.ArgumentParser(description="Query the AU Census RAG chain.")
     parser.add_argument("--question", type=str, required=True)
     parser.add_argument("--csv_path", type=Path, default=Path("data/wollongong_census.csv"))
@@ -312,6 +400,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def main() -> None:
+    """CLI entrypoint."""
+
     args = parse_args()
 
     rag = AUCensusRAGChain(

@@ -1,5 +1,22 @@
 #!/usr/bin/env python
-"""Run RAG evaluation and log metrics to MLflow."""
+"""Run RAG evaluation and log metrics to MLflow.
+
+This script is heavily commented for educational use.
+
+Evaluation flow:
+1. Build a small fixed question set.
+2. Ask the local RAG pipeline for each question.
+3. Try to compute RAGAS faithfulness/context recall.
+4. If RAGAS cannot run (e.g., no evaluator API key), log proxy metrics.
+5. Store params/metrics/artifacts in MLflow.
+
+Example runs:
+- CPU mode + local file MLflow store:
+  python src/eval_ragas.py --disable_llm --mlflow_uri file:./mlruns
+
+- Full mode with model generation:
+  python src/eval_ragas.py --mlflow_uri http://127.0.0.1:5000
+"""
 
 from __future__ import annotations
 
@@ -18,6 +35,8 @@ from rag_chain import AUCensusRAGChain
 
 
 def parse_args() -> argparse.Namespace:
+    """Parse CLI configuration for evaluation and tracking."""
+
     parser = argparse.ArgumentParser(description="Evaluate AU Census RAG and log to MLflow.")
     parser.add_argument("--csv_path", type=Path, default=Path("data/wollongong_census.csv"))
     parser.add_argument("--index_dir", type=Path, default=Path("artifacts/faiss_index"))
@@ -31,6 +50,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def _avg_income_answer(df: pd.DataFrame, suburb: str, field: str, edu: str = "Bachelor") -> str:
+    """Create deterministic ground truth label from the dataset itself."""
+
     filtered = df[
         (df["suburb"].str.lower() == suburb.lower())
         & (df["field_of_study"].str.lower() == field.lower())
@@ -42,6 +63,8 @@ def _avg_income_answer(df: pd.DataFrame, suburb: str, field: str, edu: str = "Ba
 
 
 def build_eval_set(df: pd.DataFrame) -> List[Dict]:
+    """Return fixed evaluation questions for consistent run-to-run comparison."""
+
     return [
         {
             "question": "Average income Wollongong CS grads?",
@@ -67,10 +90,21 @@ def build_eval_set(df: pd.DataFrame) -> List[Dict]:
 
 
 def _extract_numbers(text: str) -> List[str]:
+    """Extract numbers from text for lightweight numeric overlap checks."""
+
     return re.findall(r"\d[\d,]*(?:\.\d+)?", text or "")
 
 
 def proxy_metrics(rows: List[Dict]) -> Dict[str, float]:
+    """Fallback metrics when full RAGAS cannot execute.
+
+    Proxy idea:
+    - Faithfulness proxy: answer numbers appear in retrieved contexts.
+    - Context recall proxy: ground truth numbers appear in retrieved contexts.
+
+    This is not equivalent to official RAGAS but keeps the MLOps loop alive.
+    """
+
     faithfulness_hits = 0
     recall_hits = 0
 
@@ -92,6 +126,8 @@ def proxy_metrics(rows: List[Dict]) -> Dict[str, float]:
 
 
 def try_ragas(rows: List[Dict]) -> Tuple[Dict[str, float], str]:
+    """Try official RAGAS metrics first; return error string on failure."""
+
     try:
         from ragas import evaluate
         from ragas.metrics import context_recall, faithfulness
@@ -99,22 +135,27 @@ def try_ragas(rows: List[Dict]) -> Tuple[Dict[str, float], str]:
         dataset = Dataset.from_list(rows)
         result = evaluate(dataset=dataset, metrics=[faithfulness, context_recall])
         df = result.to_pandas()
+
         metric_cols = [c for c in df.columns if c not in {"question", "answer", "contexts", "ground_truth"}]
         metrics = {f"ragas_{col}": float(df[col].mean()) for col in metric_cols}
         return metrics, ""
-    except Exception as exc:  # pragma: no cover - depends on local evaluator setup
+    except Exception as exc:  # pragma: no cover - depends on evaluator setup and keys
         return {}, str(exc)
 
 
 def main() -> None:
+    """Evaluation entrypoint."""
+
     args = parse_args()
 
     if not args.csv_path.exists():
         raise FileNotFoundError(f"Missing CSV: {args.csv_path}")
 
+    # 1) Build evaluation set.
     df = pd.read_csv(args.csv_path)
     eval_items = build_eval_set(df)
 
+    # 2) Load RAG chain using same runtime options as app/CLI.
     rag = AUCensusRAGChain(
         csv_path=args.csv_path,
         index_dir=args.index_dir,
@@ -123,6 +164,7 @@ def main() -> None:
         disable_llm=args.disable_llm,
     )
 
+    # 3) Collect predictions.
     rows: List[Dict] = []
     for item in eval_items:
         out = rag.query(item["question"])
@@ -135,10 +177,12 @@ def main() -> None:
             }
         )
 
+    # 4) Try official RAGAS and fall back to proxies if not possible.
     ragas_metrics, ragas_error = try_ragas(rows)
     if not ragas_metrics:
         ragas_metrics = proxy_metrics(rows)
 
+    # 5) Log everything to MLflow.
     mlflow.set_tracking_uri(args.mlflow_uri)
     mlflow.set_experiment(args.experiment)
 
@@ -162,6 +206,7 @@ def main() -> None:
         else:
             mlflow.set_tag("ragas_fallback", "none")
 
+        # Save per-question predictions as artifact for audit/debug.
         with tempfile.TemporaryDirectory() as tmp_dir:
             preds_path = Path(tmp_dir) / "eval_predictions.json"
             preds_path.write_text(json.dumps(rows, indent=2), encoding="utf-8")
